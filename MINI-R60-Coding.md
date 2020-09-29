@@ -10,7 +10,7 @@
 ### ABG
 
 - シートベルト警告（運転席）
-  -  SBR_FAHRER
+  - SBR_FAHRER
     - aktiv :heavy_check_mark:
 
 - シートベルト警告（助手席）
