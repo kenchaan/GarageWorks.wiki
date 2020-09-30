@@ -313,100 +313,89 @@ source | description | values
 -- | -- | --
 northamericanmotoring | ウェルカムライト（ポジション2？） | soft_einschalten : 有効<br>hart_einschalten : 有効
 
-
 ## FRM（その他）
 
-### TUERAUF_STOP_MAUT
-  - [car-auto-repair
-    - ウィンドウオープン時のオードウィンドウ動作
-      - aktiv : 自動停止 :heavy_check_mark:
-      - nicht_aktiv : 停止しない
-  - [northamericanmotoring
-    - ウィンドウオープン時のオードウィンドウ動作
-      - nicht_aktiv : 停止しない
-### DOPPELBLINKIMPULS_WARNBLK
-  - [car-auto-repair
-    - ダブルブリンクハザード
-      - nicht_aktiv :heavy_check_mark:
-  - [northamericanmotoring
-    - ダブルブリンクハザード
-      - nicht_aktiv :heavy_check_mark:
-### FL_UND_NSW_NICHT_GLEICHZ
-  - [car-auto-repair
-    - ハイビーム時のフォグ
-      - nicht_aktiv : ハイビーム点灯時もフォグON :heavy_check_mark:
-  - [northamericanmotoring
-    - ハイビーム時のフォグ
-      - nicht_aktiv : ハイビーム点灯時もフォグON :heavy_check_mark:
-### LH_UND_NSW_NICHT_GLEICHZ
-  - [car-auto-repair
-    - パッシング時のフォグ
-      - nicht_aktiv : パッシング時もフォグON :heavy_check_mark:
-  - [northamericanmotoring
-    - パッシング時のフォグ
-      - nicht_aktiv : パッシング時もフォグON :heavy_check_mark:
-### SL_FKT_MIT_NSW
-  - [northamericanmotoring
-    - フォグライトスモール連動
-      - aktiv : 有効
-      - nicht_aktiv :heavy_check_mark:
+### TUERAUF_STOP_MAUT : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | ウィンドウオープン時のオードウィンドウ動作 | aktiv : 自動停止<br>nicht_aktiv : 停止しない
+northamericanmotoring | ウィンドウオープン時のオードウィンドウ動作 | nicht_aktiv : 停止しない
+
+### DOPPELBLINKIMPULS_WARNBLK : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | ダブルブリンクハザード | 
+northamericanmotoring | ダブルブリンクハザード | 
+
+### FL_UND_NSW_NICHT_GLEICHZ : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
+northamericanmotoring | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
+
+### LH_UND_NSW_NICHT_GLEICHZ : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
+northamericanmotoring | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
+
+### SL_FKT_MIT_NSW : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | フォグライトスモール連動 | aktiv : 有効
+northamericanmotoring | フォグライトスモール連動 | aktiv : 有効
 
 ## IHKA
 
-### KLIMA_MIT_AUTO
-  - [car-auto-repair
-    - 空調AUTO時エアコン動作
-      - aktiv :heavy_check_mark:
+### KLIMA_MIT_AUTO : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | 空調AUTO時エアコン動作有無 | 
 
 ## KOMBI
 
-### DIG_SPEED_PERMANENT
-  - [car-auto-repair
-    - デジタル速度表示
-      - aktiv : 常に表示？ :heavy_check_mark:
-  - [northamericanmotoring
-    - デジタル速度表示
-      - aktiv : 常に表示 :heavy_check_mark:
-### BC_DIGITAL_V_KORREKTUR
-  - [car-auto-repair
-    - 速度表示
-      - aktiv :  2-7 MPH 増し :heavy_check_mark:
-      - nicht_aktiv : 正確
-  - [northamericanmotoring
-    - 速度表示増し
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### CC_ZUENDSCHLUESSEL
-  - [car-auto-repair
-    - ドアオープン警告
-      - aktiv : 有効
-      - nicht_aktiv : 無効 :heavy_check_mark:
-  - [northamericanmotoring
-    - ドアオープン警告
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### CC_TEMPERATURWARNUNG
-  - [car-auto-repair
-    - 凍結警告
-      - nicht_aktiv : 無効 :heavy_check_mark:
+### DIG_SPEED_PERMANENT : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | デジタル速度表示 | aktiv : 常に表示？
+northamericanmotoring | デジタル速度表示 | aktiv : 常に表示
+
+### BC_DIGITAL_V_KORREKTUR : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | 速度表示 | aktiv : 2-7 MPH 増し<br>nicht_aktiv : 正確
+northamericanmotoring | 速度表示増し | nicht_aktiv : 無効
+
+### CC_ZUENDSCHLUESSEL : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | ドアオープン警告 | aktiv : 有効<br>nicht_aktiv : 無効
+northamericanmotoring | ドアオープン警告 | nicht_aktiv : 無効
+
+### CC_TEMPERATURWARNUNG : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair |  | nicht_aktiv : 無効
 
 ## SPEG
 
-### MSA_TASTER_MEM_FUNKT
-  - [car-auto-repair
-    - アイドリングストップ状態記憶
-      - aktiv : 記憶する
-      - nicht_aktiv :heavy_check_mark:
-### FH_TIPP_AUF_BFTH
-  - [northamericanmotoring
-    - ワンタッチウィンドウクローズ(運転席/助手席)
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### FH_TIPP_AUF_FATH
-  - [northamericanmotoring
-    - ワンタッチウィンドウクローズ(運転席/助手席)
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### DWA_VERBAUT
-  - [northamericanmotoring
-    - アラームシステム
-      - aktiv : 有効 :heavy_check_mark:
+### MSA_TASTER_MEM_FUNKT : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | アイドリングストップ状態記憶 | aktiv : 記憶する
+
+### FH_TIPP_AUF_BFTH : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ワンタッチウィンドウクローズ(運転席/助手席) | nicht_aktiv : 無効
+
+### FH_TIPP_AUF_FATH : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ワンタッチウィンドウクローズ(運転席/助手席) | nicht_aktiv : 無効
+
+### DWA_VERBAUT : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | アラームシステム | aktiv : 有効
+
