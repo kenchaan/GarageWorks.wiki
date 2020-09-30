@@ -39,7 +39,7 @@ car | 起動時シートベルト警告 |  
 ### KOMFORTSCHLIESSUNG_FB
 source | description | values
 -- | -- | --
-car | ロック長押しでウィンドウクローズ機能 | nicht_aktiv : 無効<br>aktiv : 有効
+car | ロック長押しでウィンドウクローズ機能 | aktiv : 有効<br>nicht_aktiv : 無効
 nam | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
 
 ### ER_KEYOUT_AUTOVR
@@ -47,6 +47,11 @@ source | description | values
 -- | -- | --
 car | キー抜去でロック解除機能 | aktiv : 有効
 nam | キー抜去でロック解除機能 | aktiv : 有効
+
+### SEL_ZV_SENDER_x
+source | description | values
+-- | -- | --
+car | アンロックで解除するドア | aktiv : 運転席のみ<br>nicht_aktiv : すべて
 
 ### FH_ABSCHALTKRITERIUM
 source | description | values
@@ -58,6 +63,18 @@ nam | ドア開けても1分間ウィンドウ停止しない | aktiv :有効
 source | description | values
 -- | -- | --
 nam | リモコントランクボタン長押し | panikalarm : アラーム
+
+## CHAMP
+
+### RADIO_WEATHERBAND
+source | description | values
+-- | -- | --
+car | 天気ラジオ | aktiv : 有効<br>nicht_aktiv : 無効
+
+### LEGAL_DISCLAIMER
+source | description | values
+-- | -- | --
+car | リーガルディスクレーマー | ld_mit_timeout : 有効<br>kein_ld : 無効
 
 ## FRM（バルブチェック系）
 
@@ -113,6 +130,7 @@ nam | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
 ### KALTUE_RFS_R_M1_9
 source | description | values
 -- | -- | --
+car | 
 nam | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_BFD_M1_5_M1_37
@@ -317,6 +335,38 @@ source | description | values
 -- | -- | --
 nam | ウェルカムライト（ポジション2？） | soft_einschalten : 有効<br>hart_einschalten : 有効
 
+## FRM（DRL）
+
+### VERHALTEN_DRL_TFL
+source | description | values
+-- | -- | --
+car | DRLのなにか | drl_l : <br>drl_tfl_off : <br>drl_s : 
+
+### DRL_TFL_BLK_V_GED
+source | description | values
+-- | -- | --
+car |  | nicht_aktiv : 
+
+### DRL_TFL_KZL
+source | description | values
+-- | -- | --
+car |  | nicht_aktiv : 
+
+### DRL_TFL_RL_BL
+source | description | values
+-- | -- | --
+car |  | nicht_aktiv : 
+
+### DRL_TFL_RL_BL_1
+source | description | values
+-- | -- | --
+car |  | nicht_aktiv : 
+
+### DRL_TFL_RL_BL_2
+source | description | values
+-- | -- | --
+car |  | nicht_aktiv : 
+
 ## FRM（その他）
 
 ### TUERAUF_STOP_MAUT
@@ -349,6 +399,26 @@ source | description | values
 car | フォグライトスモール連動 | aktiv : 有効
 nam | フォグライトスモール連動 | aktiv : 有効
 
+### FH_MAUT_ZU_ACTIV_FAT
+source | description | values
+-- | -- | --
+car | 運転席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
+
+### FH_MAUT_ZU_ACTIV_BFT
+source | description | values
+-- | -- | --
+car | 助手席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
+
+### FH_MAUT_ZU_FAT_ENABLE
+source | description | values
+-- | -- | --
+car | 運転席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
+
+### FH_MAUT_ZU_BFT_ENABLE
+source | description | values
+-- | -- | --
+car | 助手席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
+
 ## IHKA
 
 ### KLIMA_MIT_AUTO
@@ -357,6 +427,11 @@ source | description | values
 car | 空調AUTO時エアコン動作有無 | 
 
 ## KOMBI
+
+### SCHALT_PKT_DAUERHAFT
+source | description | values
+-- | -- | --
+car | 推奨シフト | aktiv : 有効
 
 ### DIG_SPEED_PERMANENT
 source | description | values
@@ -401,5 +476,6 @@ nam | ワンタッチウィンドウクローズ(運転席/助手席) | nicht_ak
 ### DWA_VERBAUT
 source | description | values
 -- | -- | --
+car | アラームシステム警告灯 | aktiv : 有効
 nam | アラームシステム | aktiv : 有効
 
