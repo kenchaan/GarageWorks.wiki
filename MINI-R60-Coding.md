@@ -7,59 +7,51 @@
 - SPEG : [FSW_PSW.TRC](https://github.com/kenchaan/GarageWorks/files/5292572/FSW_PSW.TRC.txt)
 
 ## result
-## result
+
 ### ABG
 
-- SBR_FAHRER
-  - [car-auto-repair](https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/)
-    - シートベルト警告（運転席）
-      - aktiv :heavy_check_mark:
-  - [northamericanmotoring](https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html)
-    - シートベルト警告（運転席）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-- SBR_BEIFAHRER
-  - [car-auto-repair](https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/)
-    - シートベルト警告（助手席）
-      - aktiv :heavy_check_mark:
-  - [northamericanmotoring](https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html)
-    - シートベルト警告（助手席）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-- CC_GURTWARNUNG
-  - [car-auto-repair](https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/)
-    - 起動時シートベルト警告
-      - aktiv :heavy_check_mark:
+#### SBR_FAHRER : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | シートベルト警告（運転席） |  
+northamericanmotoring | シートベルト警告（運転席） | nicht_aktiv : 無効
+
+#### SBR_BEIFAHRER : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | シートベルト警告（助手席） |  
+northamericanmotoring | シートベルト警告（助手席） | nicht_aktiv : 無効
+
+#### CC_GURTWARNUNG : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | 起動時シートベルト警告 |  
 
 ### CAS
 
-- KOMFORTSCHLIESSUNG_FB
-  - [car-auto-repair](https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/)
-    - ロック長押しでウィンドウクローズ機能
-      - nicht_aktiv : 無効
-      - aktiv : 有効 :heavy_check_mark:
-  - [northamericanmotoring](https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html)
-    - ロック長押しでウィンドウクローズ機能
-      - aktiv : 有効 :heavy_check_mark:
-- ER_KEYOUT_AUTOVR
-  - [car-auto-repair](https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/)
-    - キー抜去でロック解除機能
-      - aktiv : 有効 :heavy_check_mark:
-  - [northamericanmotoring](https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html)
-    - キー抜去でロック解除機能
-      - aktiv : 有効 :heavy_check_mark:
-- FH_ABSCHALTKRITERIUM
-  - [car-auto-repair](https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/)
-    - IGNオフ後1分間ウィンドウ操作有効
-      - aktiv :heavy_check_mark:
-  - [northamericanmotoring](https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html)
-    - ドア開けても1分間ウィンドウ停止しない
-      - aktiv :有効 :heavy_check_mark:
-- SONDERTASTE_PANIKALARM
-  - [northamericanmotoring](https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html)
-    - リモコントランクボタン長押し
-      - nicht_aktiv :heavy_check_mark:
-      - panikalarm : アラーム
+#### KOMFORTSCHLIESSUNG_FB : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | ロック長押しでウィンドウクローズ機能 | nicht_aktiv : 無効<br>aktiv : 有効
+northamericanmotoring | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
+
+#### ER_KEYOUT_AUTOVR : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | キー抜去でロック解除機能 | aktiv : 有効
+northamericanmotoring | キー抜去でロック解除機能 | aktiv : 有効
+
+#### FH_ABSCHALTKRITERIUM : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | IGNオフ後1分間ウィンドウ操作有効 | 
+northamericanmotoring | ドア開けても1分間ウィンドウ停止しない | aktiv :有効
+
+#### SONDERTASTE_PANIKALARM : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair |  | 
+northamericanmotoring | リモコントランクボタン長押し | panikalarm : アラーム
 
 ### FRM
 
