@@ -8,7 +8,7 @@
 
 # results
 
-- car-auto_repair : https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/
+- car-auto-repair : https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/
 - northamericanmotoring : https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html
 
 ## ABG
@@ -16,38 +16,38 @@
 ### SBR_FAHRER : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | シートベルト警告（運転席） |  
+car-auto-repair | シートベルト警告（運転席） |  
 northamericanmotoring | シートベルト警告（運転席） | nicht_aktiv : 無効
 
 ### SBR_BEIFAHRER : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | シートベルト警告（助手席） |  
+car-auto-repair | シートベルト警告（助手席） |  
 northamericanmotoring | シートベルト警告（助手席） | nicht_aktiv : 無効
 
 ### CC_GURTWARNUNG : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | 起動時シートベルト警告 |  
+car-auto-repair | 起動時シートベルト警告 |  
 
 ## CAS
 
 ### KOMFORTSCHLIESSUNG_FB : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ロック長押しでウィンドウクローズ機能 | nicht_aktiv : 無効<br>aktiv : 有効
+car-auto-repair | ロック長押しでウィンドウクローズ機能 | nicht_aktiv : 無効<br>aktiv : 有効
 northamericanmotoring | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
 
 ### ER_KEYOUT_AUTOVR : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | キー抜去でロック解除機能 | aktiv : 有効
+car-auto-repair | キー抜去でロック解除機能 | aktiv : 有効
 northamericanmotoring | キー抜去でロック解除機能 | aktiv : 有効
 
 ### FH_ABSCHALTKRITERIUM : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | IGNオフ後1分間ウィンドウ操作有効 | 
+car-auto-repair | IGNオフ後1分間ウィンドウ操作有効 | 
 northamericanmotoring | ドア開けても1分間ウィンドウ停止しない | aktiv :有効
 
 ### SONDERTASTE_PANIKALARM : nicht_aktiv :heavy_check_mark:
@@ -60,25 +60,25 @@ northamericanmotoring | リモコントランクボタン長押し | panikalarm 
 ### KALTUE_AL_M1_6_M2_38 : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ロービーム（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | ロービーム（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | ロービーム（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_AL_M1_6_M2_38 : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ロービーム（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | ロービーム（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | ロービーム（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_FL_M2_6_M1_04 : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ハイビーム（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | ハイビーム（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | ハイビーム（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_FL_M2_6_M1_4 : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ハイビーム（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | ハイビーム（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | ハイビーム（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_BFD_M1_5_M1_37 : nicht_aktiv :heavy_check_mark:
@@ -129,7 +129,7 @@ northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | ni
 ### WARMUE_SML_M2_8_M2_32 : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair |  | 
+car-auto-repair |  | 
 northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
 ### WARMUE_RFS_L_M2_47 : aktiv :heavy_check_mark:
@@ -145,24 +145,24 @@ northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | ni
 ### KALTUE_KZL_M2_49 : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ナンバー灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | ナンバー灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | ナンバー灯（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_KZL_M2_49 : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ナンバー灯（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | ナンバー灯（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | ナンバー灯（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_RFS_R_M1_9 : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | 後退灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | 後退灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
 
 ### WARMUE_RFS_R_M1_9nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | 後退灯（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | 後退灯（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
 
 ### KALTUE_NSW_M2_37_M1_3_C33 : aktiv :heavy_check_mark:
 source | description | values
@@ -177,7 +177,7 @@ northamericanmotoring | フォグランプ（ウォーム） | nicht_aktiv : 無
 ### KALTUE_NSL_L_M2_51 : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | リアフォグ（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | リアフォグ（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | リアフォグ（コールド） | nicht_aktiv : 無効
 
 ### KALTUE_NSL_R_M1_10 : aktiv :heavy_check_mark:
@@ -188,7 +188,7 @@ northamericanmotoring | リアフォグ（コールド） | nicht_aktiv : 無効
 ### WARMUE_NSL_L_M2_51 : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | リアフォグ（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | リアフォグ（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | リアフォグ（ウォーム） | nicht_aktiv : 無効
 
 ### WARMUE_NSL_R_M1_10 : aktiv :heavy_check_mark:
@@ -318,31 +318,31 @@ northamericanmotoring | ウェルカムライト（ポジション2？） | soft
 ### TUERAUF_STOP_MAUT : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ウィンドウオープン時のオードウィンドウ動作 | aktiv : 自動停止<br>nicht_aktiv : 停止しない
+car-auto-repair | ウィンドウオープン時のオードウィンドウ動作 | aktiv : 自動停止<br>nicht_aktiv : 停止しない
 northamericanmotoring | ウィンドウオープン時のオードウィンドウ動作 | nicht_aktiv : 停止しない
 
 ### DOPPELBLINKIMPULS_WARNBLK : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ダブルブリンクハザード | 
+car-auto-repair | ダブルブリンクハザード | 
 northamericanmotoring | ダブルブリンクハザード | 
 
 ### FL_UND_NSW_NICHT_GLEICHZ : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
+car-auto-repair | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
 northamericanmotoring | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
 
 ### LH_UND_NSW_NICHT_GLEICHZ : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
+car-auto-repair | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
 northamericanmotoring | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
 
 ### SL_FKT_MIT_NSW : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | フォグライトスモール連動 | aktiv : 有効
+car-auto-repair | フォグライトスモール連動 | aktiv : 有効
 northamericanmotoring | フォグライトスモール連動 | aktiv : 有効
 
 ## IHKA
@@ -350,39 +350,39 @@ northamericanmotoring | フォグライトスモール連動 | aktiv : 有効
 ### KLIMA_MIT_AUTO : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | 空調AUTO時エアコン動作有無 | 
+car-auto-repair | 空調AUTO時エアコン動作有無 | 
 
 ## KOMBI
 
 ### DIG_SPEED_PERMANENT : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | デジタル速度表示 | aktiv : 常に表示？
+car-auto-repair | デジタル速度表示 | aktiv : 常に表示？
 northamericanmotoring | デジタル速度表示 | aktiv : 常に表示
 
 ### BC_DIGITAL_V_KORREKTUR : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | 速度表示 | aktiv : 2-7 MPH 増し<br>nicht_aktiv : 正確
+car-auto-repair | 速度表示 | aktiv : 2-7 MPH 増し<br>nicht_aktiv : 正確
 northamericanmotoring | 速度表示増し | nicht_aktiv : 無効
 
 ### CC_ZUENDSCHLUESSEL : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ドアオープン警告 | aktiv : 有効<br>nicht_aktiv : 無効
+car-auto-repair | ドアオープン警告 | aktiv : 有効<br>nicht_aktiv : 無効
 northamericanmotoring | ドアオープン警告 | nicht_aktiv : 無効
 
 ### CC_TEMPERATURWARNUNG : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | 凍結警告 | nicht_aktiv : 無効
+car-auto-repair | 凍結警告 | nicht_aktiv : 無効
 
 ## SPEG
 
 ### MSA_TASTER_MEM_FUNKT : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | アイドリングストップ状態記憶 | aktiv : 記憶する
+car-auto-repair | アイドリングストップ状態記憶 | aktiv : 記憶する
 
 ### FH_TIPP_AUF_BFTH : aktiv :heavy_check_mark:
 source | description | values
