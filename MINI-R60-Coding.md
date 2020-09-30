@@ -89,237 +89,229 @@ northamericanmotoring | ブレーキ灯＆ウィンカー（コールド） | ni
 ### KALTUE_BL_M2_43_M2_9 : aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
+northamericanmotoring | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### KALTUE_BLM_M1_40
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（コールド）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### KALTUE_SML_M2_8_M2_32
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（コールド）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### KALTUE_RFS_L_M2_47
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（コールド）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### KALTUE_RFS_R_M1_9
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（コールド）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_BFD_M1_5_M1_37
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_BL_M2_43_M2_9
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（ウォーム）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### WARMUE_BLM_M1_40
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_SML_M2_8_M2_32
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_RFS_L_M2_47
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（ウォーム）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### WARMUE_RFS_R_M1_9
-  - [northamericanmotoring
-    - ブレーキ灯＆ウィンカー（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
+### KALTUE_BLM_M1_40 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### KALTUE_KZL_M2_49
-  - [car-auto-repair
-    - ナンバー灯（コールド）
-      - aktiv : 有効 :heavy_check_mark:
-      - nicht_aktiv : 無効
-  - [northamericanmotoring
-    - ナンバー灯（コールド）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### WARMUE_KZL_M2_49
-  - [car-auto-repair
-    - ナンバー灯（ウォーム）
-      - aktiv : 有効 :heavy_check_mark:
-      - nicht_aktiv : 無効
-  - [northamericanmotoring
-    - ナンバー灯（ウォーム）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
+### KALTUE_SML_M2_8_M2_32 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### KALTUE_RFS_R_M1_9
-  - [car-auto-repair
-    - 後退灯（コールド）
-      - aktiv : 有効
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_RFS_R_M1_9
-  - [car-auto-repair
-    - 後退灯（ウォーム）
-      - aktiv : 有効
-      - nicht_aktiv : 無効 :heavy_check_mark:
+### KALTUE_RFS_L_M2_47 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### KALTUE_NSW_M2_37_M1_3_C33
-  - [northamericanmotoring
-    - フォグランプ（コールド）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### WARMUE_NSW_M2_37_M1_3_C33
-  - [northamericanmotoring
-    - フォグランプ（ウォーム）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
+### KALTUE_RFS_R_M1_9 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### KALTUE_NSL_L_M2_51
-  - [car-auto-repair
-    - リアフォグ（コールド）
-      - aktiv : 有効
-      - nicht_aktiv : 無効 :heavy_check_mark:
-  - [northamericanmotoring
-    - リアフォグ（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### KALTUE_NSL_R_M1_10
-  - [northamericanmotoring
-    - リアフォグ（コールド）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### WARMUE_NSL_L_M2_51
-  - [car-auto-repair
-    - リアフォグ（ウォーム）
-      - aktiv : 有効
-      - nicht_aktiv : 無効 :heavy_check_mark:
-  - [northamericanmotoring
-    - リアフォグ（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_NSL_R_M1_10
-  - [northamericanmotoring
-    - リアフォグ（ウォーム）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
+### WARMUE_BFD_M1_5_M1_37 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### KALTUE_FRA_H_M2_45_M1_12
-  - [northamericanmotoring
-    - カーテシランプ（コールド）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### KALTUE_FRA_V_M1_13_M2_40
-  - [northamericanmotoring
-    - カーテシランプ（コールド）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### KALTUE_FRA_Z_M1_11_M2_44
-  - [northamericanmotoring
-    - カーテシランプ（コールド）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_FRA_H_M2_45_M1_12
-  - [northamericanmotoring
-    - カーテシランプ（ウォーム）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### WARMUE_FRA_V_M1_13_M2_40
-  - [northamericanmotoring
-    - カーテシランプ（ウォーム）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### WARMUE_FRA_Z_M1_11_M2_44
-  - [northamericanmotoring
-    - カーテシランプ（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
+### WARMUE_BL_M2_43_M2_9 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### KALTUE_TFL_M1_1_M1_33
-  - [northamericanmotoring
-    - DRL（コールド）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_TFL_M2_1_M2_33
-  - [northamericanmotoring
-    - DRL（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
+### WARMUE_BLM_M1_40 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### KALTUE_SL_1_M1_14_M2_41
-  - [northamericanmotoring
-    - Corner Lights？（コールド）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### KALTUE_SL_2_M1_16_M1_18
-  - [northamericanmotoring
-    - Corner Lights？（コールド）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_SL_1_M1_14_M2_41
-  - [northamericanmotoring
-    - Corner Lights？（ウォーム）
-      - aktiv :heavy_check_mark:
-      - nicht_aktiv : 無効
-### WARMUE_SL_2_M1_16_M1_18
-  - [northamericanmotoring
-    - Corner Lights？（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
+### WARMUE_SML_M2_8_M2_32 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair |  | 
+northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### KALTUE_IB_M1_35
-  - [northamericanmotoring
-    - 不明（コールド）
-      - nicht_aktiv : 無効 :heavy_check_mark:
-### WARMUE_IB_M1_35
-  - [northamericanmotoring
-    - 不明（ウォーム）
-      - nicht_aktiv : 無効 :heavy_check_mark:
+### WARMUE_RFS_L_M2_47 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+
+### WARMUE_RFS_R_M1_9 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_KZL_M2_49 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | ナンバー灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+northamericanmotoring | ナンバー灯（コールド） | nicht_aktiv : 無効
+
+### WARMUE_KZL_M2_49 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | ナンバー灯（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+northamericanmotoring | ナンバー灯（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_RFS_R_M1_9 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | 後退灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+
+### WARMUE_RFS_R_M1_9nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | 後退灯（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+
+### KALTUE_NSW_M2_37_M1_3_C33 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | フォグランプ（コールド） | nicht_aktiv : 無効
+
+### WARMUE_NSW_M2_37_M1_3_C33 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | フォグランプ（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_NSL_L_M2_51 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | リアフォグ（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+northamericanmotoring | リアフォグ（コールド） | nicht_aktiv : 無効
+
+### KALTUE_NSL_R_M1_10 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | リアフォグ（コールド） | nicht_aktiv : 無効
+
+### WARMUE_NSL_L_M2_51 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+car-auto_repair | リアフォグ（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+northamericanmotoring | リアフォグ（ウォーム） | nicht_aktiv : 無効
+
+### WARMUE_NSL_R_M1_10 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | リアフォグ（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_FRA_H_M2_45_M1_12 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | カーテシランプ（コールド） | nicht_aktiv : 無効
+
+### KALTUE_FRA_V_M1_13_M2_40 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | カーテシランプ（コールド） | nicht_aktiv : 無効
+
+### KALTUE_FRA_Z_M1_11_M2_44 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | カーテシランプ（コールド） | nicht_aktiv :heavy_check_mark:
+
+### WARMUE_FRA_H_M2_45_M1_12 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | カーテシランプ（ウォーム） | nicht_aktiv : 無効
+
+### WARMUE_FRA_V_M1_13_M2_40 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | カーテシランプ（ウォーム） | nicht_aktiv : 無効
+
+### WARMUE_FRA_Z_M1_11_M2_44 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | カーテシランプ（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_TFL_M1_1_M1_33 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | DRL（コールド） | nicht_aktiv :heavy_check_mark:
+
+### WARMUE_TFL_M2_1_M2_33 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | DRL（ウォーム） | 
+
+### KALTUE_SL_1_M1_14_M2_41 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | Corner Lights？（コールド） | nicht_aktiv : 無効
+
+### KALTUE_SL_2_M1_16_M1_18 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | Corner Lights？（コールド） | nicht_aktiv : 無効
+
+### WARMUE_SL_1_M1_14_M2_41 : aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | Corner Lights？（ウォーム） | nicht_aktiv : 無効
+
+### WARMUE_SL_2_M1_16_M1_18 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | Corner Lights？（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_IB_M1_35 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | 不明（コールド） | nicht_aktiv : 無効
+
+### WARMUE_IB_M1_35 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | 不明（ウォーム） | nicht_aktiv : 無効
 
 ## FRM（ウェルカムライト系）
 
-### WL_FL
-  - [northamericanmotoring
-    - ウェルカムライト（ハイビーム）
-      - soft_einschalten : 有効
-      - nicht_aktiv :heavy_check_mark:
-### WL_AL
-  - [northamericanmotoring
-    - ウェルカムライト（ロービーム）
-      - soft_einschalten : 有効
-      - nicht_aktiv :heavy_check_mark:
-### WL_NSL
-  - [northamericanmotoring
-    - ウェルカムライト（リアフォグ）
-      - soft_einschalten : 有効
-      - nicht_aktiv :heavy_check_mark:
-### WL_BLK_H
-  - [northamericanmotoring
-    - ウェルカムライト（リアウィンカー）
-      - soft_einschalten : 有効
-      - nicht_aktiv :heavy_check_mark:
-### WL_BLK_V
-  - [northamericanmotoring
-    - ウェルカムライト（フロントウィンカー）
-      - soft_einschalten : 有効
-      - nicht_aktiv :heavy_check_mark:
-### WL_POL
-  - [northamericanmotoring
-    - ウェルカムライト（Corner Light）
-      - soft_einschalten : 有効 :heavy_check_mark:
-### WL_KZL
-  - [northamericanmotoring
-    - ウェルカムライト（ナンバー灯）
-      - soft_einschalten : 有効 :heavy_check_mark:
-### 
-  - [northamericanmotoring
-    - ウェルカムライト（）
-      - soft_einschalten : 有効
-      - nicht_aktiv :heavy_check_mark:
-### WL_NSW
-  - [northamericanmotoring
-    - ウェルカムライト（フロントフォグ）
-      - soft_einschalten : 有効
-      - nicht_aktiv :heavy_check_mark:
-### WL_SL_2
-  - [northamericanmotoring
-    - ウェルカムライト（ポジション2？）
-      - soft_einschalten : 有効
-      - hart_einschalten : 有効
-      - nicht_aktiv :heavy_check_mark:
+### WL_FL : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（ハイビーム） | soft_einschalten : 有効
+
+### WL_AL : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（ロービーム） | soft_einschalten : 有効
+
+### WL_NSW : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（フロントフォグ） | soft_einschalten : 有効
+
+### WL_NSL : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（リアフォグ） | soft_einschalten : 有効
+
+### WL_BLK_V : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（フロントウィンカー） | soft_einschalten : 有効
+
+### WL_BLK_H : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（リアウィンカー） | soft_einschalten : 有効
+
+### WL_POL : soft_einschalten :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（Corner Light） | soft_einschalten : 有効
+
+### WL_KZL : soft_einschalten :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（ナンバー灯） | soft_einschalten : 有効
+
+### WL_SL_2 : nicht_aktiv :heavy_check_mark:
+source | description | values
+-- | -- | --
+northamericanmotoring | ウェルカムライト（ポジション2？） | soft_einschalten : 有効<br>hart_einschalten : 有効
 
 
 ## FRM（その他）
