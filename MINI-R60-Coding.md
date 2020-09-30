@@ -375,7 +375,7 @@ northamericanmotoring | ドアオープン警告 | nicht_aktiv : 無効
 ### CC_TEMPERATURWARNUNG : nicht_aktiv :heavy_check_mark:
 source | description | values
 -- | -- | --
-car-auto_repair |  | nicht_aktiv : 無効
+car-auto_repair | 凍結警告 | nicht_aktiv : 無効
 
 ## SPEG
 
