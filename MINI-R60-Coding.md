@@ -392,7 +392,7 @@ nam | ウェルカムライト（コーナーランプ） | soft_einschalten : �
 
 ## FRM（DRL）
 
-### :heavy_check_mark: VERHALTEN_DRL_TFL : 
+### VERHALTEN_DRL_TFL
 source | description | values
 -- | -- | --
 car | DRLのなにか | drl_l : <br>drl_tfl_off : <br>drl_s : 
