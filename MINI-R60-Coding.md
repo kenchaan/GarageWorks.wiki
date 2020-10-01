@@ -369,7 +369,7 @@ source | description | values
 -- | -- | --
 nam | ウェルカムライト（リアウィンカー） | soft_einschalten : 有効
 
-### :heavy_check_mark: WL_NSW : nicht_aktiv
+### :heavy_check_mark: WL_NSW : nicht_aktiv :arrow_right: soft_einschalten 
 source | description | values
 -- | -- | --
 **me** | ウェルカムライト（フロントフォグ） | soft_einschalten : 有効
