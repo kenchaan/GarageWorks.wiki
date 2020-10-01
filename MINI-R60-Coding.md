@@ -57,7 +57,7 @@ car | アンロックで解除するドア | aktiv : 運転席のみ<br>nicht_ak
 source | description | values
 -- | -- | --
 car | IGNオフ後1分間ウィンドウ操作有効 | 
-nam | ドア開けても1分間ウィンドウ停止しない | aktiv :有効
+nam | ドア開けても1分間ウィンドウ停止しない | nicht_aktiv : 有効
 
 ### SONDERTASTE_PANIKALARM
 source | description | values
@@ -70,121 +70,123 @@ nam | リモコントランクボタン長押し | panikalarm : アラーム
 source | description | values
 -- | -- | --
 car | 天気ラジオ | aktiv : 有効<br>nicht_aktiv : 無効
+nam | 天気ラジオ | aktiv : 有効
 
 ### LEGAL_DISCLAIMER
 source | description | values
 -- | -- | --
 car | リーガルディスクレーマー | ld_mit_timeout : 有効<br>kein_ld : 無効
 
+### LEGAL_DISCLAIMER_TIME
+source | description | values
+-- | -- | --
+nam | リーガルディスクレーマー | kein_ld : 無効
+
 ## FRM（バルブチェック系）
+
+### KALTUE_SL_1_M1_14_M2_41
+source | description | values
+-- | -- | --
+nam | ポジションランプ（コールド） | nicht_aktiv : 無効
+
+### WARMUE_SL_1_M1_14_M2_41
+source | description | values
+-- | -- | --
+nam | ポジションランプ（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_SL_2_M1_16_M1_18
+source | description | values
+-- | -- | --
+nam | ポジションランプ（コールド） | nicht_aktiv : 無効
+
+### WARMUE_SL_2_M1_16_M1_18
+source | description | values
+-- | -- | --
+nam | ポジションランプ（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_AL_M1_6_M2_38
 source | description | values
 -- | -- | --
-car | ロービーム（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+car | ロービーム（コールド） | nicht_aktiv : 無効
 nam | ロービーム（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_AL_M1_6_M2_38
 source | description | values
 -- | -- | --
-car | ロービーム（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+car | ロービーム（ウォーム） | nicht_aktiv : 無効
 nam | ロービーム（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_FL_M2_6_M1_04
 source | description | values
 -- | -- | --
-car | ハイビーム（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+car | ハイビーム（コールド） | nicht_aktiv : 無効
 nam | ハイビーム（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_FL_M2_6_M1_4
 source | description | values
 -- | -- | --
-car | ハイビーム（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+car | ハイビーム（ウォーム） | nicht_aktiv : 無効
 nam | ハイビーム（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_BFD_M1_5_M1_37
 source | description | values
 -- | -- | --
-nam | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### KALTUE_BL_M2_43_M2_9
-source | description | values
--- | -- | --
-nam | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### KALTUE_BLM_M1_40
-source | description | values
--- | -- | --
-nam | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### KALTUE_SML_M2_8_M2_32
-source | description | values
--- | -- | --
-nam | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### KALTUE_RFS_L_M2_47
-source | description | values
--- | -- | --
-nam | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### KALTUE_RFS_R_M1_9
-source | description | values
--- | -- | --
-car | 
-nam | ブレーキ灯＆ウィンカー（コールド） | nicht_aktiv : 無効
+nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_BFD_M1_5_M1_37
 source | description | values
 -- | -- | --
-nam | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_BL_M2_43_M2_9
+source | description | values
+-- | -- | --
+nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_BL_M2_43_M2_9
 source | description | values
 -- | -- | --
-nam | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_BLM_M1_40
+source | description | values
+-- | -- | --
+nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_BLM_M1_40
 source | description | values
 -- | -- | --
-nam | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_SML_M2_8_M2_32
+source | description | values
+-- | -- | --
+nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_SML_M2_8_M2_32
 source | description | values
 -- | -- | --
-car |  | 
-nam | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_RFS_L_M2_47
+source | description | values
+-- | -- | --
+nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_RFS_L_M2_47
 source | description | values
 -- | -- | --
-nam | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
-
-### WARMUE_RFS_R_M1_9
-source | description | values
--- | -- | --
-nam | ブレーキ灯＆ウィンカー（ウォーム） | nicht_aktiv : 無効
-
-### KALTUE_KZL_M2_49
-source | description | values
--- | -- | --
-car | ナンバー灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ナンバー灯（コールド） | nicht_aktiv : 無効
-
-### WARMUE_KZL_M2_49
-source | description | values
--- | -- | --
-car | ナンバー灯（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ナンバー灯（ウォーム） | nicht_aktiv : 無効
+nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_RFS_R_M1_9
 source | description | values
 -- | -- | --
-car | 後退灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### WARMUE_RFS_R_M1_9nicht_aktiv :heavy_check_mark:
+### WARMUE_RFS_R_M1_9
 source | description | values
 -- | -- | --
-car | 後退灯（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
+nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_NSW_M2_37_M1_3_C33
 source | description | values
@@ -196,39 +198,81 @@ source | description | values
 -- | -- | --
 nam | フォグランプ（ウォーム） | nicht_aktiv : 無効
 
+### KALTUE_NSL_R_M2_51
+source | description | values
+-- | -- | --
+car | リアフォグ右（コールド） | nicht_aktiv : 無効
+
+### WARMUE_NSL_R_M2_51
+source | description | values
+-- | -- | --
+car | リアフォグ右（ウォーム） | nicht_aktiv : 無効
+
 ### KALTUE_NSL_L_M2_51
 source | description | values
 -- | -- | --
-car | リアフォグ（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
+car | リアフォグ左（コールド） | nicht_aktiv : 無効
 nam | リアフォグ（コールド） | nicht_aktiv : 無効
+
+### WARMUE_NSL_L_M2_51
+source | description | values
+-- | -- | --
+car | リアフォグ左（ウォーム） | nicht_aktiv : 無効
+nam | リアフォグ（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_NSL_R_M1_10
 source | description | values
 -- | -- | --
 nam | リアフォグ（コールド） | nicht_aktiv : 無効
 
-### WARMUE_NSL_L_M2_51
-source | description | values
--- | -- | --
-car | リアフォグ（ウォーム） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | リアフォグ（ウォーム） | nicht_aktiv : 無効
-
 ### WARMUE_NSL_R_M1_10
 source | description | values
 -- | -- | --
 nam | リアフォグ（ウォーム） | nicht_aktiv : 無効
 
+### KALTUE_RFS_R_M1_9
+source | description | values
+-- | -- | --
+car | バックランプ右（コールド） | nicht_aktiv : 無効
+
+### WARMUE_RFS_R_M1_9
+source | description | values
+-- | -- | --
+car |バックランプ右 （ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_RFS_L_M1_9
+source | description | values
+-- | -- | --
+car | バックランプ左（コールド） | nicht_aktiv : 無効
+
+### WARMUE_RFS_L_M1_9
+source | description | values
+-- | -- | --
+car | バックランプ左（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_KZL_M2_49
+source | description | values
+-- | -- | --
+car | ナンバー灯（コールド） | nicht_aktiv : 無効
+nam | ナンバー灯（コールド） | nicht_aktiv : 無効
+
+### WARMUE_KZL_M2_49
+source | description | values
+-- | -- | --
+car | ナンバー灯（ウォーム） | nicht_aktiv : 無効
+nam | ナンバー灯（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_TFL_M1_1_M1_33
+source | description | values
+-- | -- | --
+nam | DRL | nicht_aktiv : 無効
+
+### WARMUE_TFL_M2_1_M2_33
+source | description | values
+-- | -- | --
+nam | DRL | nicht_aktiv : 無効
+
 ### KALTUE_FRA_H_M2_45_M1_12
-source | description | values
--- | -- | --
-nam | カーテシランプ（コールド） | nicht_aktiv : 無効
-
-### KALTUE_FRA_V_M1_13_M2_40
-source | description | values
--- | -- | --
-nam | カーテシランプ（コールド） | nicht_aktiv : 無効
-
-### KALTUE_FRA_Z_M1_11_M2_44
 source | description | values
 -- | -- | --
 nam | カーテシランプ（コールド） | nicht_aktiv : 無効
@@ -238,45 +282,35 @@ source | description | values
 -- | -- | --
 nam | カーテシランプ（ウォーム） | nicht_aktiv : 無効
 
+### KALTUE_FRA_V_M1_13_M2_40
+source | description | values
+-- | -- | --
+nam | カーテシランプ（コールド） | nicht_aktiv : 無効
+
 ### WARMUE_FRA_V_M1_13_M2_40
 source | description | values
 -- | -- | --
 nam | カーテシランプ（ウォーム） | nicht_aktiv : 無効
+
+### KALTUE_FRA_Z_M1_11_M2_44
+source | description | values
+-- | -- | --
+nam | カーテシランプ（コールド） | nicht_aktiv : 無効
 
 ### WARMUE_FRA_Z_M1_11_M2_44
 source | description | values
 -- | -- | --
 nam | カーテシランプ（ウォーム） | nicht_aktiv : 無効
 
-### KALTUE_TFL_M1_1_M1_33
+### KALTUE_POL_M2_50_M1_8
 source | description | values
 -- | -- | --
-nam | DRL（コールド） | nicht_aktiv
+nam | コーナーランプ（コールド） | nicht_aktiv : 無効
 
-### WARMUE_TFL_M2_1_M2_33
+### WARMUE_POL_M2_50_M1_8
 source | description | values
 -- | -- | --
-nam | DRL（ウォーム） | 
-
-### KALTUE_SL_1_M1_14_M2_41
-source | description | values
--- | -- | --
-nam | Corner Lights？（コールド） | nicht_aktiv : 無効
-
-### KALTUE_SL_2_M1_16_M1_18
-source | description | values
--- | -- | --
-nam | Corner Lights？（コールド） | nicht_aktiv : 無効
-
-### WARMUE_SL_1_M1_14_M2_41
-source | description | values
--- | -- | --
-nam | Corner Lights？（ウォーム） | nicht_aktiv : 無効
-
-### WARMUE_SL_2_M1_16_M1_18
-source | description | values
--- | -- | --
-nam | Corner Lights？（ウォーム） | nicht_aktiv : 無効
+nam | コーナーランプ（ウォーム） | nicht_aktiv : 無効
 
 ### KALTUE_IB_M1_35
 source | description | values
@@ -290,25 +324,20 @@ nam | 不明（ウォーム） | nicht_aktiv : 無効
 
 ## FRM（ウェルカムライト系）
 
-### WL_FL
+### WL_SL_2
 source | description | values
 -- | -- | --
-nam | ウェルカムライト（ハイビーム） | soft_einschalten : 有効
+nam | ウェルカムライト（ポジション2？） | soft_einschalten : 有効<br>hart_einschalten : 有効
 
 ### WL_AL
 source | description | values
 -- | -- | --
 nam | ウェルカムライト（ロービーム） | soft_einschalten : 有効
 
-### WL_NSW
+### WL_FL
 source | description | values
 -- | -- | --
-nam | ウェルカムライト（フロントフォグ） | soft_einschalten : 有効
-
-### WL_NSL
-source | description | values
--- | -- | --
-nam | ウェルカムライト（リアフォグ） | soft_einschalten : 有効
+nam | ウェルカムライト（ハイビーム） | soft_einschalten : 有効
 
 ### WL_BLK_V
 source | description | values
@@ -320,20 +349,25 @@ source | description | values
 -- | -- | --
 nam | ウェルカムライト（リアウィンカー） | soft_einschalten : 有効
 
-### WL_POL
+### WL_NSW
 source | description | values
 -- | -- | --
-nam | ウェルカムライト（Corner Light） | soft_einschalten : 有効
+nam | ウェルカムライト（フロントフォグ） | soft_einschalten : 有効
+
+### WL_NSL
+source | description | values
+-- | -- | --
+nam | ウェルカムライト（リアフォグ） | soft_einschalten : 有効
 
 ### WL_KZL
 source | description | values
 -- | -- | --
 nam | ウェルカムライト（ナンバー灯） | soft_einschalten : 有効
 
-### WL_SL_2
+### WL_POL
 source | description | values
 -- | -- | --
-nam | ウェルカムライト（ポジション2？） | soft_einschalten : 有効<br>hart_einschalten : 有効
+nam | ウェルカムライト（コーナーランプ） | soft_einschalten : 有効
 
 ## FRM（DRL）
 
@@ -373,13 +407,17 @@ car |  | nicht_aktiv :
 source | description | values
 -- | -- | --
 car | ウィンドウオープン時のオードウィンドウ動作 | aktiv : 自動停止<br>nicht_aktiv : 停止しない
+
+### TUERAUF_STOP_MAUT_3R
+source | description | values
+-- | -- | --
 nam | ウィンドウオープン時のオードウィンドウ動作 | nicht_aktiv : 停止しない
 
 ### DOPPELBLINKIMPULS_WARNBLK
 source | description | values
 -- | -- | --
 car | ダブルブリンクハザード | 
-nam | ダブルブリンクハザード | 
+nam | ダブルブリンクハザード | aktiv : 有効
 
 ### FL_UND_NSW_NICHT_GLEICHZ
 source | description | values
