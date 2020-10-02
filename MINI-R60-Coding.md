@@ -17,20 +17,20 @@
 
 ## ABG
 
-### :heavy_check_mark: SBR_FAHRER : aktiv
+### SBR_FAHRER
 source | description | values
 -- | -- | --
 **me** | シートベルトアラーム | nicht_aktiv : 解除
 car | シートベルト警告（運転席） |  
 nam | シートベルト警告（運転席） | nicht_aktiv : 無効
 
-### :heavy_check_mark: SBR_BEIFAHRER : aktiv
+### SBR_BEIFAHRER
 source | description | values
 -- | -- | --
 car | シートベルト警告（助手席） |  
 nam | シートベルト警告（助手席） | nicht_aktiv : 無効
 
-### :heavy_check_mark: CC_GURTWARNUNG : aktiv
+### CC_GURTWARNUNG
 source | description | values
 -- | -- | --
 **me** | シートベルト警告表示 | nicht_aktiv : 解除
@@ -38,31 +38,31 @@ car | 起動時シートベルト警告 |  
 
 ## CAS
 
-### :heavy_check_mark: KOMFORTSCHLIESSUNG_FB : aktiv
+### KOMFORTSCHLIESSUNG_FB
 source | description | values
 -- | -- | --
 **me** | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
 car | ロック長押しでウィンドウクローズ機能 | aktiv : 有効<br>nicht_aktiv : 無効
 nam | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
 
-### :heavy_check_mark: ER_KEYOUT_AUTOVR : aktiv
+### ER_KEYOUT_AUTOVR
 source | description | values
 -- | -- | --
 car | キー抜去でロック解除機能 | aktiv : 有効
 nam | キー抜去でロック解除機能 | aktiv : 有効
 
-### :heavy_check_mark: SEL_ZV_SENDER_x : nicht_aktiv
+### SEL_ZV_SENDER_x
 source | description | values
 -- | -- | --
 car | アンロックで解除するドア（キーごとに設定） | aktiv : 運転席のみ<br>nicht_aktiv : すべて
 
-### :heavy_check_mark: FH_ABSCHALTKRITERIUM : aktiv
+### FH_ABSCHALTKRITERIUM
 source | description | values
 -- | -- | --
 car | IGNオフ後1分間ウィンドウ操作有効 | 
 nam | ドア開けても1分間ウィンドウ停止しない | nicht_aktiv : 有効
 
-### :heavy_check_mark: SONDERTASTE_PANIKALARM : nicht_aktiv
+### SONDERTASTE_PANIKALARM
 source | description | values
 -- | -- | --
 nam | リモコントランクボタン長押し | panikalarm : アラーム
@@ -88,122 +88,122 @@ nam | リーガルディスクレーマー | kein_ld : 無効
 
 ## FRM（バルブチェック系）
 
-### :heavy_check_mark: KALTUE_SL_1_M1_14_M2_41 : nicht_aktiv
+### KALTUE_SL_1_M1_14_M2_41
 source | description | values
 -- | -- | --
 nam | ポジションランプ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_SL_1_M1_14_M2_41 : nicht_aktiv
+### WARMUE_SL_1_M1_14_M2_41
 source | description | values
 -- | -- | --
 nam | ポジションランプ（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_SL_2_M1_16_M1_18 : nicht_aktiv
+### KALTUE_SL_2_M1_16_M1_18
 source | description | values
 -- | -- | --
 nam | ポジションランプ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_SL_2_M1_16_M1_18 : nicht_aktiv
+### WARMUE_SL_2_M1_16_M1_18
 source | description | values
 -- | -- | --
 nam | ポジションランプ（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_AL_M1_6_M2_38 : nicht_aktiv
+### KALTUE_AL_M1_6_M2_38
 source | description | values
 -- | -- | --
 car | ロービーム（コールド） | nicht_aktiv : 無効
 nam | ロービーム（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_AL_M1_6_M2_38 : nicht_aktiv
+### WARMUE_AL_M1_6_M2_38
 source | description | values
 -- | -- | --
 car | ロービーム（ウォーム） | nicht_aktiv : 無効
 nam | ロービーム（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_FL_M2_6_M1_04 : nicht_aktiv
+### KALTUE_FL_M2_6_M1_04
 source | description | values
 -- | -- | --
 car | ハイビーム（コールド） | nicht_aktiv : 無効
 nam | ハイビーム（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_FL_M2_6_M1_4 : nicht_aktiv
+### WARMUE_FL_M2_6_M1_4
 source | description | values
 -- | -- | --
 car | ハイビーム（ウォーム） | nicht_aktiv : 無効
 nam | ハイビーム（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_BFD_M1_5_M1_37 : nicht_aktiv
+### KALTUE_BFD_M1_5_M1_37
 source | description | values
 -- | -- | --
 nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_BFD_M1_5_M1_37 : nicht_aktiv
+### WARMUE_BFD_M1_5_M1_37
 source | description | values
 -- | -- | --
 nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_BL_M2_43_M2_9 : nicht_aktiv
+### KALTUE_BL_M2_43_M2_9
 source | description | values
 -- | -- | --
 **me** | ブレーキ（コールド） | nicht_aktiv : 無効
 nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_BL_M2_43_M2_9 : nicht_aktiv
+### WARMUE_BL_M2_43_M2_9
 source | description | values
 -- | -- | --
 nam | ウィンカー（ウォーム） | nicht_aktiv : 無効
 nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_BLM_M1_40 : nicht_aktiv
+### KALTUE_BLM_M1_40
 source | description | values
 -- | -- | --
 nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_BLM_M1_40 : nicht_aktiv
+### WARMUE_BLM_M1_40
 source | description | values
 -- | -- | --
 nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_SML_M2_8_M2_32 : nicht_aktiv
+### KALTUE_SML_M2_8_M2_32
 source | description | values
 -- | -- | --
 nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_SML_M2_8_M2_32 : nicht_aktiv
+### WARMUE_SML_M2_8_M2_32
 source | description | values
 -- | -- | --
 nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_RFS_L_M2_47 : nicht_aktiv
+### KALTUE_RFS_L_M2_47
 source | description | values
 -- | -- | --
 **me** | 不明（コールド） | nicht_aktiv : 無効
 nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_RFS_L_M2_47 : nicht_aktiv
+### WARMUE_RFS_L_M2_47
 source | description | values
 -- | -- | --
 **me** | 不明（ウォーム） | nicht_aktiv : 無効
 nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_RFS_R_M1_9 : nicht_aktiv
+### KALTUE_RFS_R_M1_9
 source | description | values
 -- | -- | --
 **me** | 不明（コールド） | nicht_aktiv : 無効
 nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_RFS_R_M1_9 : nicht_aktiv
+### WARMUE_RFS_R_M1_9
 source | description | values
 -- | -- | --
 **me** | 不明（ウォーム） | nicht_aktiv : 無効
 nam | ブレーキ＆ウィンカー（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_NSW_M2_37_M1_3_C33 : nicht_aktiv
+### KALTUE_NSW_M2_37_M1_3_C33
 source | description | values
 -- | -- | --
 nam | フォグランプ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_NSW_M2_37_M1_3_C33 : nicht_aktiv
+### WARMUE_NSW_M2_37_M1_3_C33
 source | description | values
 -- | -- | --
 nam | フォグランプ（ウォーム） | nicht_aktiv : 無効
@@ -218,34 +218,34 @@ source | description | values
 -- | -- | --
 car | リアフォグ右（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_NSL_L_M2_51 : nicht_aktiv
+### KALTUE_NSL_L_M2_51
 source | description | values
 -- | -- | --
 car | リアフォグ左（コールド） | nicht_aktiv : 無効
 nam | リアフォグ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_NSL_L_M2_51 : nicht_aktiv
+### WARMUE_NSL_L_M2_51
 source | description | values
 -- | -- | --
 car | リアフォグ左（ウォーム） | nicht_aktiv : 無効
 nam | リアフォグ（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_NSL_R_M1_10 : nicht_aktiv
+### KALTUE_NSL_R_M1_10
 source | description | values
 -- | -- | --
 nam | リアフォグ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_NSL_R_M1_10 : nicht_aktiv
+### WARMUE_NSL_R_M1_10
 source | description | values
 -- | -- | --
 nam | リアフォグ（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_RFS_R_M1_9 : nicht_aktiv
+### KALTUE_RFS_R_M1_9
 source | description | values
 -- | -- | --
 car | バックランプ右（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_RFS_R_M1_9 : nicht_aktiv
+### WARMUE_RFS_R_M1_9
 source | description | values
 -- | -- | --
 car |バックランプ右 （ウォーム） | nicht_aktiv : 無効
@@ -260,101 +260,101 @@ source | description | values
 -- | -- | --
 car | バックランプ左（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_KZL_M2_49 : nicht_aktiv
+### KALTUE_KZL_M2_49
 source | description | values
 -- | -- | --
 **me** | ナンバー灯（コールド） | nicht_aktiv : 無効
 car | ナンバー灯（コールド） | nicht_aktiv : 無効
 nam | ナンバー灯（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_KZL_M2_49 : nicht_aktiv
+### WARMUE_KZL_M2_49
 source | description | values
 -- | -- | --
 **me** | ナンバー灯（ウォーム） | nicht_aktiv : 無効
 car | ナンバー灯（ウォーム） | nicht_aktiv : 無効
 nam | ナンバー灯（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_TFL_M1_1_M1_33 : nicht_aktiv
+### KALTUE_TFL_M1_1_M1_33
 source | description | values
 -- | -- | --
 nam | DRL | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_TFL_M2_1_M2_33 : nicht_aktiv
+### WARMUE_TFL_M2_1_M2_33
 source | description | values
 -- | -- | --
 nam | DRL | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_FRA_H_M2_45_M1_12 : nicht_aktiv
+### KALTUE_FRA_H_M2_45_M1_12
 source | description | values
 -- | -- | --
 **me** | サイドウィンカー＆フロントウィンカー（コールド） | nicht_aktiv : 無効
 nam | カーテシランプ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_FRA_H_M2_45_M1_12 : nicht_aktiv
+### WARMUE_FRA_H_M2_45_M1_12
 source | description | values
 -- | -- | --
 **me** | サイドウィンカー＆フロントウィンカー（ウォーム） | nicht_aktiv : 無効
 nam | カーテシランプ（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_FRA_V_M1_13_M2_40 : nicht_aktiv
+### KALTUE_FRA_V_M1_13_M2_40
 source | description | values
 -- | -- | --
 **me** | サイドウィンカー＆フロントウィンカー（コールド） | nicht_aktiv : 無効
 nam | カーテシランプ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_FRA_V_M1_13_M2_40 : nicht_aktiv
+### WARMUE_FRA_V_M1_13_M2_40
 source | description | values
 -- | -- | --
 **me** | サイドウィンカー＆フロントウィンカー（ウォーム） | nicht_aktiv : 無効
 nam | カーテシランプ（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_FRA_Z_M1_11_M2_44 : nicht_aktiv
+### KALTUE_FRA_Z_M1_11_M2_44
 source | description | values
 -- | -- | --
 **me** | リアウィンカー？（コールド） | nicht_aktiv : 無効
 nam | カーテシランプ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_FRA_Z_M1_11_M2_44 : nicht_aktiv
+### WARMUE_FRA_Z_M1_11_M2_44
 source | description | values
 -- | -- | --
 **me** | リアウィンカー？（ウォーム） | nicht_aktiv : 無効
 nam | カーテシランプ（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_POL_M2_50_M1_8 : nicht_aktiv
+### KALTUE_POL_M2_50_M1_8
 source | description | values
 -- | -- | --
 **me** | ポジション（コールド） | nicht_aktiv : 無効
 nam | コーナーランプ（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_POL_M2_50_M1_8 : nicht_aktiv
+### WARMUE_POL_M2_50_M1_8
 source | description | values
 -- | -- | --
 **me** | ポジション（ウォーム） | nicht_aktiv : 無効
 nam | コーナーランプ（ウォーム） | nicht_aktiv : 無効
 
-### :heavy_check_mark: KALTUE_IB_M1_35 : nicht_aktiv
+### KALTUE_IB_M1_35
 source | description | values
 -- | -- | --
 nam | 不明（コールド） | nicht_aktiv : 無効
 
-### :heavy_check_mark: WARMUE_IB_M1_35 : nicht_aktiv
+### WARMUE_IB_M1_35
 source | description | values
 -- | -- | --
 nam | 不明（ウォーム） | nicht_aktiv : 無効
 
 ## FRM（ウェルカムライト系）
 
-### :heavy_check_mark: WL_SL_2 : nicht_aktiv
+### WL_SL_2
 source | description | values
 -- | -- | --
 nam | ウェルカムライト（ポジション2？） | soft_einschalten : 有効<br>hart_einschalten : 有効
 
-### :heavy_check_mark: WL_AL : nicht_aktiv
+### WL_AL
 source | description | values
 -- | -- | --
 nam | ウェルカムライト（ロービーム） | soft_einschalten : 有効
 
-### :heavy_check_mark: WL_FL : nicht_aktiv
+### WL_FL
 source | description | values
 -- | -- | --
 nam | ウェルカムライト（ハイビーム） | soft_einschalten : 有効
@@ -369,23 +369,23 @@ source | description | values
 -- | -- | --
 nam | ウェルカムライト（リアウィンカー） | soft_einschalten : 有効
 
-### :heavy_check_mark: WL_NSW : nicht_aktiv :arrow_right: soft_einschalten 
+### WL_NSW : nicht_aktiv :arrow_righ
 source | description | values
 -- | -- | --
 **me** | ウェルカムライト（フロントフォグ） | soft_einschalten : 有効
 nam | ウェルカムライト（フロントフォグ） | soft_einschalten : 有効
 
-### :heavy_check_mark: WL_NSL : nicht_aktiv
+### WL_NSL
 source | description | values
 -- | -- | --
 nam | ウェルカムライト（リアフォグ） | soft_einschalten : 有効
 
-### :heavy_check_mark: WL_KZL : soft_einschalten
+### WL_KZL
 source | description | values
 -- | -- | --
 nam | ウェルカムライト（ナンバー灯） | soft_einschalten : 有効
 
-### :heavy_check_mark: WL_POL : soft_einschalten
+### WL_POL
 source | description | values
 -- | -- | --
 nam | ウェルカムライト（コーナーランプ） | soft_einschalten : 有効
@@ -397,7 +397,7 @@ source | description | values
 -- | -- | --
 car | DRLのなにか | drl_l : <br>drl_tfl_off : <br>drl_s : 
 
-### :heavy_check_mark: VERHALTEN_DRL_TFL_3R : drl_s
+### VERHALTEN_DRL_TFL_3R
 source | description | values
 -- | -- | --
 
@@ -428,12 +428,12 @@ car |  | nicht_aktiv :
 
 ## FRM（その他）
 
-### :heavy_check_mark: SIDEMARKER_US_MIT_FRA_V : nicht_aktiv
+### SIDEMARKER_US_MIT_FRA_V
 source | description | values
 -- | -- | --
 **me** | ウィンカーポジション | aktiv : 有効
 
-### :heavy_check_mark: ASP_KOMFORT_EINKLAPP : aktiv
+### ASP_KOMFORT_EINKLAPP
 source | description | values
 -- | -- | --
 **me** | リモコンキーでドアミラー格納 | aktiv : 有効
@@ -448,30 +448,30 @@ source | description | values
 -- | -- | --
 nam | ドアオープン時のオードウィンドウ動作 | nicht_aktiv : 停止しない
 
-### :heavy_check_mark: FH_TUERAUF_STOP_MAUT_3R : nicht_aktiv
+### FH_TUERAUF_STOP_MAUT_3R
 source | description | values
 -- | -- | --
 **me** | ドアオープンでもウィンドウクローズ | nicht_aktiv : 有効
 
-### :heavy_check_mark: DOPPELBLINKIMPULS_WARNBLK : nicht_aktiv
+### DOPPELBLINKIMPULS_WARNBLK
 source | description | values
 -- | -- | --
 car | ダブルブリンクハザード | 
 nam | ダブルブリンクハザード | aktiv : 有効
 
-### :heavy_check_mark: FL_UND_NSW_NICHT_GLEICHZ : nicht_aktiv
+### FL_UND_NSW_NICHT_GLEICHZ
 source | description | values
 -- | -- | --
 car | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
 nam | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
 
-### :heavy_check_mark: LH_UND_NSW_NICHT_GLEICHZ : nicht_aktiv
+### LH_UND_NSW_NICHT_GLEICHZ
 source | description | values
 -- | -- | --
 car | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
 nam | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
 
-### :heavy_check_mark: SL_FKT_MIT_NSW : nicht_aktiv
+### SL_FKT_MIT_NSW
 source | description | values
 -- | -- | --
 **me** | フォグライトスモール連動 | aktiv : 有効
@@ -488,71 +488,71 @@ source | description | values
 -- | -- | --
 car | 助手席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
 
-### :heavy_check_mark: FH_MAUT_ZU_FAT_ENABLE : aktiv
+### FH_MAUT_ZU_FAT_ENABLE
 source | description | values
 -- | -- | --
 car | 運転席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
 
-### :heavy_check_mark: FH_MAUT_ZU_BFT_ENABLE : aktiv
+### FH_MAUT_ZU_BFT_ENABLE
 source | description | values
 -- | -- | --
 car | 助手席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
 
 ## IHKA
 
-### :heavy_check_mark: KLIMA_MIT_AUTO : aktiv
+### KLIMA_MIT_AUTO
 source | description | values
 -- | -- | --
 car | 空調AUTO時エアコン動作有無 | 
 
 ## KOMBI
 
-### :heavy_check_mark: SCHALT_PKT_DAUERHAFT : nicht_aktiv
+### SCHALT_PKT_DAUERHAFT
 source | description | values
 -- | -- | --
 car | 推奨シフト | aktiv : 有効
 
-### :heavy_check_mark: DIG_SPEED_PERMANENT : aktiv
+### DIG_SPEED_PERMANENT
 source | description | values
 -- | -- | --
 car | デジタル速度表示 | aktiv : 常に表示？
 nam | デジタル速度表示 | aktiv : 常に表示
 
-### :heavy_check_mark: BC_DIGITAL_V_KORREKTUR : aktiv
+### BC_DIGITAL_V_KORREKTUR
 source | description | values
 -- | -- | --
 car | 速度表示 | aktiv : 2-7 MPH 増し<br>nicht_aktiv : 正確
 nam | 速度表示増し | nicht_aktiv : 無効
 
-### :heavy_check_mark: CC_ZUENDSCHLUESSEL : nicht_aktiv
+### CC_ZUENDSCHLUESSEL
 source | description | values
 -- | -- | --
 car | ドアオープン警告 | aktiv : 有効<br>nicht_aktiv : 無効
 nam | ドアオープン警告 | nicht_aktiv : 無効
 
-### :heavy_check_mark: CC_TEMPERATURWARNUNG : nicht_aktiv
+### CC_TEMPERATURWARNUNG
 source | description | values
 -- | -- | --
 car | 凍結警告 | nicht_aktiv : 無効
 
 ## SPEG
 
-### :heavy_check_mark: MSA_TASTER_MEM_FUNKT : nicht_aktiv
+### MSA_TASTER_MEM_FUNKT
 source | description | values
 -- | -- | --
 car | アイドリングストップ状態記憶 | aktiv : 記憶する
 
-### :heavy_check_mark: FH_TIPP_AUF_BFTH : aktiv
+### FH_TIPP_AUF_BFTH
 source | description | values
 -- | -- | --
 nam | ワンタッチウィンドウクローズ(運転席/助手席) | nicht_aktiv : 無効
 
-### :heavy_check_mark: FH_TIPP_AUF_FATH : aktiv
+### FH_TIPP_AUF_FATH
 source | description | values
 -- | -- | --
 nam | ワンタッチウィンドウクローズ(運転席/助手席) | nicht_aktiv : 無効
 
-### :heavy_check_mark: DWA_VERBAUT : aktiv
+### DWA_VERBAUT
 source | description | values
 -- | -- | --
 car | アラームシステム警告灯 | aktiv : 有効
