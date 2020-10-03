@@ -11,7 +11,7 @@
 
 # results
 
-- ncsd : NCSdummy
+- ncsd : NCS Dummy
 - me : 独自調査
 - car : https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/
 - nam : https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html
