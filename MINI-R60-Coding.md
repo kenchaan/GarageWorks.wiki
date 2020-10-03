@@ -51,7 +51,7 @@ source | description | values
 car | キー抜去でロック解除機能 | aktiv : 有効
 nam | キー抜去でロック解除機能 | aktiv : 有効
 
-### SEL_ZV_SENDER_1/2/3/4 : nicht_aktiv
+### SEL_ZV_SENDER_[1|2|3|4] : nicht_aktiv
 source | description | values
 -- | -- | --
 car | アンロックで解除するドア（キーごとに設定） | aktiv : 運転席のみ<br>nicht_aktiv : すべて
@@ -85,6 +85,11 @@ source | description | values
 -- | -- | --
 **me** | リーガルディスクレーマー | kein_ld : 解除
 nam | リーガルディスクレーマー | kein_ld : 無効
+
+### SPEEDLOCK_X_KMH_[MIN|MAX]
+source | description | values
+-- | -- | --
+**me** | ナビ操作禁止解除 | FFで実質解除だったはず……
 
 ## FRM（バルブチェック系）
 
@@ -428,10 +433,20 @@ car |  | nicht_aktiv :
 
 ## FRM（その他）
 
+### :heavy_check_mark: MIND_ANZ_ZYKL_TIPP_BLK[|_1|_2|_3] : 03 :arrow_right: 05
+source | description | values
+-- | -- | --
+**me** | ワンタッチターンシグナル回数変更 | 03 : 3回<br>05 : 5回
+
 ### :heavy_check_mark: SIDEMARKER_US_MIT_FRA_V : nicht_aktiv :arrow_right: aktiv
 source | description | values
 -- | -- | --
 **me** | ウィンカーポジション | aktiv : 有効
+
+### :heavy_check_mark: PWM_FRA_V_FKT_SIDEMARKER : 1000 :arrow_right: 0AAA
+source | description | values
+-- | -- | --
+**me** | ウィンカーポジション照度 | 1000 : 0%<br>0AAA : 12V
 
 ### ASP_KOMFORT_EINKLAPP : aktiv
 source | description | values
