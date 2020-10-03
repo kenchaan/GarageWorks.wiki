@@ -45,35 +45,53 @@ car | 起動時シートベルト警告 |  
 ### KOMFORTSCHLIESSUNG_FB : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | ロック長押しでウィンドウクローズ機能 | aktiv : 有効<br>nicht_aktiv : 無効
 **me** | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
 car | ロック長押しでウィンドウクローズ機能 | aktiv : 有効<br>nicht_aktiv : 無効
 nam | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
 
+### KMFRT_SCHLIESSEN : 00
+source | description | values
+-- | -- | --
+**NCSD** | リモコンキー長押し時間 | 秒
+**me** | リモコンキー長押し時間 | 
+
+### KMFRT_SCHL_VORNE : 05
+source | description | values
+-- | -- | --
+**NCSD** | 自動ウィンドウクローズ遅延時間 | 100ミリ秒
+**me** | リモコンキーでウィンドウオープン フロント遅延 | 
+
+### KMFRT_OEFF_HINTEN : 05
+source | description | values
+-- | -- | --
+**NCSD** | 自動ウィンドウクローズ遅延時間 | 100ミリ秒
+**me** | リモコンキーでウィンドウオープン リア遅延 | 
+
 ### ER_KEYOUT_AUTOVR : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | キー抜去でロック解除機能 | aktiv : 有効<br>nicht_aktiv : 無効
 car | キー抜去でロック解除機能 | aktiv : 有効
 nam | キー抜去でロック解除機能 | aktiv : 有効
 
 ### SEL_ZV_SENDER_[1|2|3|4] : nicht_aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | aktiv : 有効<br>nicht_aktiv : 無効
 car | アンロックで解除するドア（キーごとに設定） | aktiv : 運転席のみ<br>nicht_aktiv : すべて
 
 ### FH_ABSCHALTKRITERIUM : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | ドアオープン後のパワーウィンドウ動作 | aktiv : 無効<br>nicht_aktiv : ドアが閉じるまで有効
 car | IGNオフ後1分間ウィンドウ操作有効 | 
 nam | ドア開けても1分間ウィンドウ停止しない | nicht_aktiv : 有効
 
 ### SONDERTASTE_PANIKALARM : nicht_aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | リモコンボタン3長押しでアラーム&ウィンドウクローズ | panikalarm : 有効<br>nicht_aktiv : 無効
 nam | リモコントランクボタン長押し | panikalarm : アラーム
 
 ## CHAMP
