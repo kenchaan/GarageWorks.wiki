@@ -406,7 +406,7 @@ source | description | values
 -- | -- | --
 **NCSD** | BrakeForceDisplay | soft_einschalten : 有効<br>hart_einschalten : 有効<br>nicht_aktiv : 無効
 
-### :heavy_check_mark: WL_FRA_V : nicht_aktiv
+### :heavy_check_mark: WL_FRA_V : nicht_aktiv :arrow_right: soft_einschalten
 source | description | values
 -- | -- | --
 **NCSD** | フロントウィンカー | soft_einschalten : 有効<br>nicht_aktiv : 無効
