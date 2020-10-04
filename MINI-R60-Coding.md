@@ -21,7 +21,7 @@
 ### SBR_FAHRER : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | シートベルト警告（運転席） | aktiv : 有効<br>nicht_aktiv : 無効
 **me** | シートベルトアラーム | nicht_aktiv : 解除
 car | シートベルト警告（運転席） |  
 nam | シートベルト警告（運転席） | nicht_aktiv : 無効
@@ -29,14 +29,14 @@ nam | シートベルト警告（運転席） | nicht_aktiv : 無効
 ### SBR_BEIFAHRER : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | シートベルト警告（助手席） | aktiv : 有効<br>nicht_aktiv : 無効
 car | シートベルト警告（助手席） |  
 nam | シートベルト警告（助手席） | nicht_aktiv : 無効
 
 ### CC_GURTWARNUNG : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | シートベルト警告通知 | aktiv : 有効<br>nicht_aktiv : 無効
 **me** | シートベルト警告表示 | nicht_aktiv : 解除
 car | 起動時シートベルト警告 |  
 
@@ -599,7 +599,6 @@ car | 助手席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 
 ### KLIMA_MIT_AUTO : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
 car | 空調AUTO時エアコン動作有無 | 
 
 ## KOMBI
@@ -607,34 +606,39 @@ car | 空調AUTO時エアコン動作有無 |
 ### SCHALT_PKT_DAUERHAFT : nicht_aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | 常にギアシフト表示 | aktiv : 有効<br>nicht_aktiv : 無効
 car | 推奨シフト | aktiv : 有効
 
 ### DIG_SPEED_PERMANENT : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | 常にデジタル速度表示 | aktiv : 有効<br>nicht_aktiv : 無効
 car | デジタル速度表示 | aktiv : 常に表示？
 nam | デジタル速度表示 | aktiv : 常に表示
+
+### BC_V_KORREKTUR : aktiv
+source | description | values
+-- | -- | --
+**NCSD** | 速度表示補正 | aktiv : 有効<br>nicht_aktiv : 無効
 
 ### BC_DIGITAL_V_KORREKTUR : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | デジタル速度表示補正 | aktiv : 有効<br>nicht_aktiv : 無効
 car | 速度表示 | aktiv : 2-7 MPH 増し<br>nicht_aktiv : 正確
 nam | 速度表示増し | nicht_aktiv : 無効
 
 ### CC_ZUENDSCHLUESSEL : nicht_aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | ドアオープン時キー警告 | aktiv : 有効<br>nicht_aktiv : 無効
 car | ドアオープン警告 | aktiv : 有効<br>nicht_aktiv : 無効
 nam | ドアオープン警告 | nicht_aktiv : 無効
 
 ### CC_TEMPERATURWARNUNG : nicht_aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | 温度警告 | aktiv : 有効<br>nicht_aktiv : 無効
 car | 凍結警告 | nicht_aktiv : 無効
 
 ## SPEG
@@ -642,24 +646,24 @@ car | 凍結警告 | nicht_aktiv : 無効
 ### MSA_TASTER_MEM_FUNKT : nicht_aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | アイドリングストップ状態記憶 | aktiv : 有効<br>nicht_aktiv : 無効
 car | アイドリングストップ状態記憶 | aktiv : 記憶する
 
 ### FH_TIPP_AUF_BFTH : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
-nam | ワンタッチウィンドウクローズ(運転席/助手席) | nicht_aktiv : 無効
+**NCSD** | ワンタッチウィンドウオープン（助手席） | aktiv : 有効<br>nicht_aktiv : 無効
+nam | ワンタッチウィンドウクローズ（運転席/助手席） | nicht_aktiv : 無効
 
 ### FH_TIPP_AUF_FATH : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
-nam | ワンタッチウィンドウクローズ(運転席/助手席) | nicht_aktiv : 無効
+**NCSD** | ワンタッチウィンドウオープン（運転席） | aktiv : 有効<br>nicht_aktiv : 無効
+nam | ワンタッチウィンドウクローズ（運転席/助手席） | nicht_aktiv : 無効
 
 ### DWA_VERBAUT : aktiv
 source | description | values
 -- | -- | --
-**NCSD** |  | 
+**NCSD** | アラームシステム装備 | aktiv : 有効<br>nicht_aktiv : 無効
 car | アラームシステム警告灯 | aktiv : 有効
 nam | アラームシステム | aktiv : 有効
