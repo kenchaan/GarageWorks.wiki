@@ -85,7 +85,7 @@ source | description | values
 **NCSD** | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | aktiv : 有効<br>nicht_aktiv : 無効
 car | アンロックで解除するドア（キーごとに設定） | aktiv : 運転席のみ<br>nicht_aktiv : すべて
 
-### FH_ABSCHALTKRITERIUM : aktiv
+### :heavy_check_mark: FH_ABSCHALTKRITERIUM : aktiv :arrow_right: nicht_aktiv
 source | description | values
 -- | -- | --
 **NCSD** | ドアオープン後のパワーウィンドウ動作 | aktiv : 無効<br>nicht_aktiv : ドアが閉じるまで有効
