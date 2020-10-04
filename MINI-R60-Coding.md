@@ -443,7 +443,7 @@ nam | コーナーランプ | soft_einschalten : 有効
 
 ## FRM（デイライト）
 
-### VERHALTEN_DRL_TFL_3R : drl_s
+### :heavy_check_mark: VERHALTEN_DRL_TFL_3R : drl_s
 source | description | values
 -- | -- | --
 **NCSD** | デイライト | drl_tfl_off : 無効<br>drls_ : USA（dedicated light）<br>drl_h : USA（ハイビーム）<br>drl_l : USA（ロービーム）<br>tfl_s : EU（dedicated light）
