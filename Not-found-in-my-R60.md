@@ -57,12 +57,12 @@ source | description | values
 -- | -- | --
 nam | リアウィンカー | soft_einschalten : 有効
 
-FRM（DRL）
+FRM（デイライト）
 
 ### VERHALTEN_DRL_TFL
 source | description | values
 -- | -- | --
-car | DRLのなにか | drl_l : <br>drl_tfl_off : <br>drl_s : 
+car | デイライトのなにか | drl_l : <br>drl_tfl_off : <br>drl_s : 
 
 ### DRL_TFL_BLK_V_GED
 source | description | values
