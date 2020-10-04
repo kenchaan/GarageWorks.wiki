@@ -543,17 +543,28 @@ source | description | values
 car | デジタル速度表示 | aktiv : 常に表示？
 nam | デジタル速度表示 | aktiv : 常に表示
 
-### BC_V_KORREKTUR : aktiv
+### :heavy_check_mark: BC_V_KORREKTUR : aktiv :arrow_right: nicht_aktiv
 source | description | values
 -- | -- | --
 **NCSD** | 速度表示補正 | aktiv : 有効<br>nicht_aktiv : 無効
 
-### BC_DIGITAL_V_KORREKTUR : aktiv
+### :heavy_check_mark: BC_DIGITAL_V_KORREKTUR : aktiv :arrow_right: nicht_aktiv
 source | description | values
 -- | -- | --
 **NCSD** | デジタル速度表示補正 | aktiv : 有効<br>nicht_aktiv : 無効
 car | 速度表示 | aktiv : 2-7 MPH 増し<br>nicht_aktiv : 正確
 nam | 速度表示増し | nicht_aktiv : 無効
+
+- aktiv
+  - 32km/h @ 2速・2000rpm
+  - 45km/h @ 3速・2000rpm
+  - 59km/h @ 4速・2000rpm
+  - 70km/h @ 5速・2000rpm
+- nicht_aktiv
+  - km/h @ 2速・2000rpm
+  - km/h @ 3速・2000rpm
+  - km/h @ 4速・2000rpm
+  - km/h @ 5速・2000rpm
 
 ### CC_ZUENDSCHLUESSEL : nicht_aktiv
 source | description | values
@@ -562,7 +573,7 @@ source | description | values
 car | ドアオープン警告 | aktiv : 有効<br>nicht_aktiv : 無効
 nam | ドアオープン警告 | nicht_aktiv : 無効
 
-### CC_TEMPERATURWARNUNG : nicht_aktiv
+### :heavy_check_mark: CC_TEMPERATURWARNUNG : nicht_aktiv :arrow_right: aktiv
 source | description | values
 -- | -- | --
 **NCSD** | 温度警告 | aktiv : 有効<br>nicht_aktiv : 無効
