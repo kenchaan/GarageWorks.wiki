@@ -14,7 +14,7 @@
 [[Not found in my R60]]
 
 - **NCSD** : NCS Dummy
-- me : 独自調査/前車実績
+- me : 出典不明/独自調査/前車実績
 - car : https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/
 - nam : https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html
 
