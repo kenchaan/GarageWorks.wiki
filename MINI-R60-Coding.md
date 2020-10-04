@@ -1,5 +1,6 @@
-- [names.txt](https://github.com/kenchaan/GarageWorks/files/5305918/names.txt)
-- [コーディングメモ.txt](https://github.com/kenchaan/GarageWorks/files/5305916/default.txt)
+- [Guide to R60 Coding I.pdf](https://github.com/kenchaan/GarageWorks/files/5323162/Guide.to.R60.Coding.I.pdf)
+- [Guide to R60 Coding II.pdf](https://github.com/kenchaan/GarageWorks/files/5323163/Guide.to.R60.Coding.II.pdf)
+- [各ランプ名](https://github.com/kenchaan/GarageWorks/files/5323161/names.txt)
 
 # backup
 - ABG : [FSW_PSW.TRC](https://github.com/kenchaan/GarageWorks/files/5321216/FSW_PSW.TRC.txt) / [NETTODAT.TRC](https://github.com/kenchaan/GarageWorks/files/5321217/NETTODAT.TRC.txt)
