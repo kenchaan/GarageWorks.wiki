@@ -562,10 +562,10 @@ nam | 速度表示増し | nicht_aktiv : 無効
   - 59km/h @ 4速・2000rpm
   - 70km/h @ 5速・2000rpm
 - nicht_aktiv
-  - km/h @ 2速・2000rpm
-  - km/h @ 3速・2000rpm
-  - km/h @ 4速・2000rpm
-  - km/h @ 5速・2000rpm
+  - 30km/h @ 2速・2000rpm
+  - 43km/h @ 3速・2000rpm
+  - 56km/h @ 4速・2000rpm
+  - 67km/h @ 5速・2000rpm
 
 ### CC_ZUENDSCHLUESSEL : nicht_aktiv
 source | description | values
