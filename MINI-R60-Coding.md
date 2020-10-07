@@ -8,6 +8,7 @@
 - FRM : [FSW_PSW.TRC](https://github.com/kenchaan/GarageWorks/files/5321220/FSW_PSW.TRC.txt) / [NETTODAT.TRC](https://github.com/kenchaan/GarageWorks/files/5321221/NETTODAT.TRC.txt)
 - IHKA : [FSW_PSW.TRC](https://github.com/kenchaan/GarageWorks/files/5321223/FSW_PSW.TRC.txt) / [NETTODAT.TRC](https://github.com/kenchaan/GarageWorks/files/5321224/NETTODAT.TRC.txt)
 - KOMBI : [FSW_PSW.TRC](https://github.com/kenchaan/GarageWorks/files/5321225/FSW_PSW.TRC.txt) / [NETTODAT.TRC](https://github.com/kenchaan/GarageWorks/files/5321226/NETTODAT.TRC.txt)
+- RLS : [FSW_PSW.TRC](https://github.com/kenchaan/GarageWorks/files/5340390/FSW_PSW.TRC.txt) / [NETTODAT.TRC](https://github.com/kenchaan/GarageWorks/files/5340391/NETTODAT.TRC.txt)
 - SPEG : [FSW_PSW.TRC](https://github.com/kenchaan/GarageWorks/files/5321227/FSW_PSW.TRC.txt) / [NETTODAT.TRC](https://github.com/kenchaan/GarageWorks/files/5321228/NETTODAT.TRC.txt)
 
 # results
