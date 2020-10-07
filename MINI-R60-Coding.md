@@ -586,7 +586,7 @@ car | 凍結警告 | nicht_aktiv : 無効
 ### :heavy_check_mark: FLC_SCHWELLWERT_SATZ : wert_01 :arrow_right: wert_02
 source | description | values
 -- | -- | --
-**NCSD** | オートライト感度 | wert_01: 高感度<br>wert_02: 通常<br>wert_03: 超高感度<br>wert_04: 高感度
+**NCSD** | オートライト感度 | wert_01 : 高感度<br>wert_02 : 通常<br>wert_03 : 超高感度<br>wert_04 : 高感度
 
 ## SPEG
 
