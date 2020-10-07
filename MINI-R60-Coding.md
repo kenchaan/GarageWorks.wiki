@@ -581,6 +581,13 @@ source | description | values
 **NCSD** | 温度警告 | aktiv : 有効<br>nicht_aktiv : 無効
 car | 凍結警告 | nicht_aktiv : 無効
 
+## RLS
+
+### :heavy_check_mark: FLC_SCHWELLWERT_SATZ : wert_01 :arrow_right: wert_02
+source | description | values
+-- | -- | --
+**NCSD** | オートライト感度 | wert_01: 高感度<br>wert_02: 通常<br>wert_03: 超高感度<br>wert_04: 高感度
+
 ## SPEG
 
 ### MSA_TASTER_MEM_FUNKT : nicht_aktiv
