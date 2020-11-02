@@ -583,6 +583,11 @@ car | 凍結警告 | nicht_aktiv : 無効
 
 ## RLS
 
+### FLC_SCHWELLWERT : wert_01
+source | description | values
+-- | -- | --
+me | オートライト感度 | 
+
 ### :heavy_check_mark: FLC_SCHWELLWERT_SATZ : wert_01 :arrow_right: wert_02
 source | description | values
 -- | -- | --
