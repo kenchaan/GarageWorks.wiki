@@ -445,10 +445,10 @@ nam | コーナーランプ | soft_einschalten : 有効
 
 ## FRM（デイライト）
 
-### :heavy_check_mark: VERHALTEN_DRL_TFL_3R : drl_s :arrow_right: drl_tfl_off
+### :heavy_check_mark: VERHALTEN_DRL_TFL_3R : drl_s :arrow_right: drl_tfl_off :arrow_right: drl_s
 source | description | values
 -- | -- | --
-**NCSD** | デイライト | drl_tfl_off : 無効<br>drls_ : USA（dedicated light）<br>drl_h : USA（ハイビーム）<br>drl_l : USA（ロービーム）<br>tfl_s : EU（dedicated light）
+**NCSD** | デイライト | drl_tfl_off : 無効<br>drl_s : USA（dedicated light）<br>drl_h : USA（ハイビーム）<br>drl_l : USA（ロービーム）<br>tfl_s : EU（dedicated light）
 
 ## FRM（その他）
 
@@ -503,7 +503,7 @@ source | description | values
 car | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
 nam | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
 
-### :heavy_check_mark: SL_FKT_MIT_NSW : nicht_aktiv :arrow_right: aktiv
+### :heavy_check_mark: SL_FKT_MIT_NSW : nicht_aktiv :arrow_right: aktiv :arrow_right: nicht_aktiv
 source | description | values
 -- | -- | --
 **NCSD** | ポジションランプでのフォグ | aktiv : 有効<br>nicht_aktiv : 無効
