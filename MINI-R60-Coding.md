@@ -557,16 +557,12 @@ source | description | values
 car | 速度表示 | aktiv : 2-7 MPH 増し<br>nicht_aktiv : 正確
 nam | 速度表示増し | nicht_aktiv : 無効
 
-- aktiv
-  - 32km/h @ 2速・2000rpm
-  - 45km/h @ 3速・2000rpm
-  - 59km/h @ 4速・2000rpm
-  - 70km/h @ 5速・2000rpm
-- nicht_aktiv
-  - 30km/h @ 2速・2000rpm
-  - 43km/h @ 3速・2000rpm
-  - 56km/h @ 4速・2000rpm
-  - 67km/h @ 5速・2000rpm
+@2000rpm | aktiv | nicht_aktiv
+-- | -- | --
+2速 | 32km/h | 30km/h
+3速 | 45km/h | 43km/h
+4速 | 59km/h | 56km/h
+5速 | 70km/h | 67km/h
 
 ### CC_ZUENDSCHLUESSEL : nicht_aktiv
 source | description | values
