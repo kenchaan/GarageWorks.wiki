@@ -440,7 +440,7 @@ nam | ナンバー灯 | soft_einschalten : 有効
 ### WL_POL : soft_einschalten
 source | description | values
 -- | -- | --
-**NCSD** | corner light | soft_einschalten : 有効<br>nicht_aktiv : 無効
+**NCSD** | corner light<br>サイドウィンカー？ | soft_einschalten : 有効<br>nicht_aktiv : 無効
 nam | コーナーランプ | soft_einschalten : 有効
 
 ## FRM（デイライト）
