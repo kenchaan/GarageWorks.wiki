@@ -50,9 +50,9 @@ item | description |values | 2014JCW | 2013S
 [KALTUE\|WARMUE]_FL_M2_6_M1_04 | ハイビーム | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]_BL_M2_43_M2_9 | ブレーキ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]_BFD_M1_5_M1_37 | BrakeForceDisplay | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE]_FRA_V_M1_13_M2_40 | フロントウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE]_FRA_H_M2_45_M1_12 | リアウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE]_FRA_Z_M1_11_M2_44 | サイドウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_FRA_V_M1_13_M2_40 | フロントウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
+[KALTUE\|WARMUE]_FRA_H_M2_45_M1_12 | リアウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
+[KALTUE\|WARMUE]_FRA_Z_M1_11_M2_44 | サイドウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv | nicht_aktiv
 [KALTUE\|WARMUE]_NSW_M2_37_M1_3_C33 | フォグランプ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]_NSL_L_M2_51 | リアフォグ左 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]_NSL_R_M1_10 | リアフォグ右 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
