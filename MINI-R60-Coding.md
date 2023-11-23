@@ -21,242 +21,60 @@
 
 ## ABG
 
-item | description | source | values | 2014JCW | 2013S
--- | -- | -- | -- | -- | --
-SBR_FAHRER | シートベルト警告（運転席）| NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv
-SBR_BEIFAHRER | シートベルト警告（助手席） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
-CC_GURTWARNUNG | 起動時シートベルト警告通知 | NCSD<br>car | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+SBR_FAHRER | シートベルト警告（運転席） | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv
+SBR_BEIFAHRER | シートベルト警告（助手席） | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+CC_GURTWARNUNG | 起動時シートベルト警告通知 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv
  
 ## CAS
 
-item | description | source | values | 2014JCW | 2013S
--- | -- | -- | -- | -- | --
-KOMFORTSCHLIESSUNG_FB | ロック長押しでウィンドウクローズ機能 | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv
-KMFRT_SCHLIESSEN | リモコンキー長押し時間 | NCSD | x100ミリ秒 |  | 00
-KMFRT_SCHL_VORNE | 自動ウィンドウクローズ遅延時間（フロント） | NCSD | x100ミリ秒 |  | 05
-KMFRT_OEFF_HINTEN | 自動ウィンドウクローズ遅延時間（リア） | NCSD | x100ミリ秒 |  | 05
-ER_KEYOUT_AUTOVR | キー抜去でロック解除機能 | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
-SEL_ZV_SENDER_[1\|2\|3\|4] | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | NCSD<br>car | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-FH_ABSCHALTKRITERIUM | ドアオープン後のパワーウィンドウ動作 | NCSD<br>car<br>nam | aktiv: 無効<br>nicht_aktiv: ドアが閉じるまで有効 |  | aktiv -> nicht_aktiv
-SONDERTASTE_PANIKALARM | リモコンボタン3長押しでアラーム&ウィンドウクローズ | NCSD<br>nam | panikalarm: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+KOMFORTSCHLIESSUNG_FB | ロック長押しでウィンドウクローズ機能 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv
+KMFRT_SCHLIESSEN | リモコンキー長押し時間 | x100ミリ秒 |  | 00
+KMFRT_SCHL_VORNE | 自動ウィンドウクローズ遅延時間（フロント） | x100ミリ秒 |  | 05
+KMFRT_OEFF_HINTEN | 自動ウィンドウクローズ遅延時間（リア） | x100ミリ秒 |  | 05
+ER_KEYOUT_AUTOVR | キー抜去でロック解除機能 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+SEL_ZV_SENDER_[1\|2\|3\|4] | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+FH_ABSCHALTKRITERIUM | ドアオープン後のパワーウィンドウ動作 | aktiv: 無効<br>nicht_aktiv: ドアが閉じるまで有効 |  | aktiv -> nicht_aktiv
+SONDERTASTE_PANIKALARM | リモコンボタン3長押しでアラーム&ウィンドウクローズ | panikalarm: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 
 ## FRM（バルブチェック系）
-item | description | source | values | 2014JCW | 2013S
--- | -- | -- | -- | -- | --
-KALTUE_SL_1_M1_14_M2_41 | ポジションランプ1（コールド） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-WARMUE_SL_1_M1_14_M2_41 | ポジションランプ1（ホット） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-KALTUE_SL_2_M1_16_M1_18 | ポジションランプ2（コールド） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-WARMUE_SL_2_M1_16_M1_18 | ポジションランプ2（ホット） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-KALTUE_AL_M1_6_M2_38 | ロービーム（コールド） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-WARMUE_AL_M1_6_M2_38 | ロービーム（ホット） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-KALTUE_FL_M2_6_M1_04 | ハイビーム（コールド） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-WARMUE_FL_M2_6_M1_4 | ハイビーム（ホット） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-KALTUE_BL_M2_43_M2_9 | ブレーキ（コールド） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-WARMUE_BL_M2_43_M2_9 | ブレーキ（ホット） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-KALTUE_BFD_M1_5_M1_37 | BrakeForceDisplay（コールド） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-WARMUE_BFD_M1_5_M1_37 | BrakeForceDisplay（ホット） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
- |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | 
 
-
-
-
-### KALTUE_FRA_V_M1_13_M2_40 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | フロントウィンカー（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | サイドウィンカー＆フロントウィンカー（コールド） | nicht_aktiv : 無効
-nam | カーテシランプ（コールド） | nicht_aktiv : 無効
-
-### WARMUE_FRA_V_M1_13_M2_40 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | フロントウィンカー（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | サイドウィンカー＆フロントウィンカー（ホット） | nicht_aktiv : 無効
-nam | カーテシランプ（ホット） | nicht_aktiv : 無効
-
-### KALTUE_FRA_H_M2_45_M1_12 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リアウィンカー（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | サイドウィンカー＆フロントウィンカー（コールド） | nicht_aktiv : 無効
-nam | カーテシランプ（コールド） | nicht_aktiv : 無効
-
-### WARMUE_FRA_H_M2_45_M1_12 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リアウィンカー（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | サイドウィンカー＆フロントウィンカー（ホット） | nicht_aktiv : 無効
-nam | カーテシランプ（ホット） | nicht_aktiv : 無効
-
-### KALTUE_FRA_Z_M1_11_M2_44 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | サイドウィンカー（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | リアウィンカー？（コールド） | nicht_aktiv : 無効
-nam | カーテシランプ（コールド） | nicht_aktiv : 無効
-
-### WARMUE_FRA_Z_M1_11_M2_44 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | サイドウィンカー（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | リアウィンカー？（ホット） | nicht_aktiv : 無効
-nam | カーテシランプ（ホット） | nicht_aktiv : 無効
-
-### KALTUE_NSW_M2_37_M1_3_C33 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | フォグランプ（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | フォグランプ（コールド） | nicht_aktiv : 無効
-
-### WARMUE_NSW_M2_37_M1_3_C33 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | フォグランプ（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | フォグランプ（ホット） | nicht_aktiv : 無効
-
-### KALTUE_NSL_L_M2_51 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リアフォグ左（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-car | リアフォグ左（コールド） | nicht_aktiv : 無効
-nam | リアフォグ（コールド） | nicht_aktiv : 無効
-
-### WARMUE_NSL_L_M2_51 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リアフォグ左（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-car | リアフォグ左（ホット） | nicht_aktiv : 無効
-nam | リアフォグ（ホット） | nicht_aktiv : 無効
-
-### KALTUE_NSL_R_M1_10 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リアフォグ右（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | リアフォグ（コールド） | nicht_aktiv : 無効
-
-### WARMUE_NSL_R_M1_10 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リアフォグ右（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | リアフォグ（ホット） | nicht_aktiv : 無効
-
-### KALTUE_RFS_L_M2_47 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | バックランプ左（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | 不明（コールド） | nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### WARMUE_RFS_L_M2_47 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | バックランプ左（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | 不明（ホット） | nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（ホット） | nicht_aktiv : 無効
-
-### KALTUE_RFS_R_M1_9 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | バックランプ右（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | 不明（コールド） | nicht_aktiv : 無効
-car | バックランプ右（コールド） | nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### WARMUE_RFS_R_M1_9 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | バックランプ右（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | 不明（ホット） | nicht_aktiv : 無効
-car |バックランプ右 （ホット） | nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（ホット） | nicht_aktiv : 無効
-
-### KALTUE_KZL_M2_49 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ナンバー灯（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ナンバー灯（コールド） | nicht_aktiv : 無効
-car | ナンバー灯（コールド） | nicht_aktiv : 無効
-nam | ナンバー灯（コールド） | nicht_aktiv : 無効
-
-### WARMUE_KZL_M2_49 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ナンバー灯（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ナンバー灯（ホット） | nicht_aktiv : 無効
-car | ナンバー灯（ホット） | nicht_aktiv : 無効
-nam | ナンバー灯（ホット） | nicht_aktiv : 無効
-
-### KALTUE_TFL_M1_1_M1_33 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | デイライト（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | デイライト（コールド） | nicht_aktiv : 無効
-
-### WARMUE_TFL_M2_1_M2_33 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | デイライト（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | デイライト（ホット） | nicht_aktiv : 無効
-
-### KALTUE_POL_M2_50_M1_8 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | コーナーランプ（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ポジション（コールド） | nicht_aktiv : 無効
-nam | コーナーランプ（コールド） | nicht_aktiv : 無効
-
-### WARMUE_POL_M2_50_M1_8 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | コーナーランプ（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ポジション（ホット） | nicht_aktiv : 無効
-nam | コーナーランプ（ホット） | nicht_aktiv : 無効
-
-### KALTUE_SML_M2_8_M2_32 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | SideMarkerLight（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### WARMUE_SML_M2_8_M2_32 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | SideMarkerLight（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（ホット） | nicht_aktiv : 無効
-
-### KALTUE_IB_M1_35 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | InteriorLight（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | 不明（コールド） | nicht_aktiv : 無効
-
-### WARMUE_IB_M1_35 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | InteriorLight（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | 不明（ホット） | nicht_aktiv : 無効
-
-### KALTUE_BLM_M1_40 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | 不明（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### WARMUE_BLM_M1_40 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | 不明（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（ホット） | nicht_aktiv : 無効
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+[KALTUE\|WARMUE]_SL_1_M1_14_M2_41 | ポジションランプ1 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_SL_2_M1_16_M1_18 | ポジションランプ2 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_AL_M1_6_M2_38 | ロービーム | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_FL_M2_6_M1_04 | ハイビーム | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_BL_M2_43_M2_9 | ブレーキ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_BFD_M1_5_M1_37 | BrakeForceDisplay | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_FRA_V_M1_13_M2_40 | フロントウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_FRA_H_M2_45_M1_12 | リアウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_FRA_Z_M1_11_M2_44 | サイドウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_NSW_M2_37_M1_3_C33 | フォグランプ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_NSL_L_M2_51 | リアフォグ左 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_NSL_R_M1_10 | リアフォグ右 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_RFS_L_M2_47 | バックランプ左 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_RFS_R_M1_9 | バックランプ右 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_KZL_M2_49 | ナンバー灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+KALTUE_TFL_M1_1_M1_33 | デイライト（コールド） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WARMUE_TFL_M2_1_M2_33 | デイライト（ホット） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_POL_M2_50_M1_8 | コーナーランプ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_SML_M2_8_M2_32 | SideMarkerLight | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_IB_M1_35 | InteriorLight | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]_BLM_M1_40 | 不明 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE] |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE] |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE] |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE] |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 
 ## FRM（ウェルカムライト系）
+
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+ |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | 
 
 ### WL_DAUER : 14
 source | description | values
