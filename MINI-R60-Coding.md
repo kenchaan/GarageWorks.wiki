@@ -16,168 +16,57 @@
 [[Not found in my R60]]
 
 - **NCSD** : NCS Dummy
-- me : 出典不明/独自調査/前車実績
 - car : https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/
 - nam : https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html
 
-:heavy_check_mark: : 現車(2013 S)実績
-
 ## ABG
 
-### SBR_FAHRER : aktiv
-source | description | values
--- | -- | --
-**NCSD** | シートベルト警告（運転席） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | シートベルトアラーム | nicht_aktiv : 解除
-nam | シートベルト警告（運転席） | nicht_aktiv : 無効
-
-### SBR_BEIFAHRER : aktiv
-source | description | values
--- | -- | --
-**NCSD** | シートベルト警告（助手席） | aktiv : 有効<br>nicht_aktiv : 無効
-car | シートベルト警告（助手席） |  
-nam | シートベルト警告（助手席） | nicht_aktiv : 無効
-
-### CC_GURTWARNUNG : aktiv
-source | description | values
--- | -- | --
-**NCSD** | シートベルト警告通知 | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | シートベルト警告表示 | nicht_aktiv : 解除
-car | 起動時シートベルト警告 |  
-
+item | description | source | values | 2014JCW | 2013S
+-- | -- | -- | -- | -- | --
+SBR_FAHRER | シートベルト警告（運転席）| NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv
+SBR_BEIFAHRER | シートベルト警告（助手席） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+CC_GURTWARNUNG | 起動時シートベルト警告通知 | NCSD<br>car | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv
+ 
 ## CAS
 
-### KOMFORTSCHLIESSUNG_FB : aktiv
-source | description | values
--- | -- | --
-**NCSD** | ロック長押しでウィンドウクローズ機能 | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
-car | ロック長押しでウィンドウクローズ機能 | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ロック長押しでウィンドウクローズ機能 | aktiv : 有効
-
-### KMFRT_SCHLIESSEN : 00
-source | description | values
--- | -- | --
-**NCSD** | リモコンキー長押し時間 | 秒
-**me** | リモコンキー長押し時間 | 
-
-### KMFRT_SCHL_VORNE : 05
-source | description | values
--- | -- | --
-**NCSD** | 自動ウィンドウクローズ遅延時間 | 100ミリ秒
-**me** | リモコンキーでウィンドウオープン フロント遅延 | 
-
-### KMFRT_OEFF_HINTEN : 05
-source | description | values
--- | -- | --
-**NCSD** | 自動ウィンドウクローズ遅延時間 | 100ミリ秒
-**me** | リモコンキーでウィンドウオープン リア遅延 | 
-
-### ER_KEYOUT_AUTOVR : aktiv
-source | description | values
--- | -- | --
-**NCSD** | キー抜去でロック解除機能 | aktiv : 有効<br>nicht_aktiv : 無効
-car | キー抜去でロック解除機能 | aktiv : 有効
-nam | キー抜去でロック解除機能 | aktiv : 有効
-
-### SEL_ZV_SENDER_[1|2|3|4] : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | aktiv : 有効<br>nicht_aktiv : 無効
-car | アンロックで解除するドア（キーごとに設定） | aktiv : 運転席のみ<br>nicht_aktiv : すべて
-
-### :heavy_check_mark: FH_ABSCHALTKRITERIUM : aktiv :arrow_right: nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ドアオープン後のパワーウィンドウ動作 | aktiv : 無効<br>nicht_aktiv : ドアが閉じるまで有効
-car | IGNオフ後1分間ウィンドウ操作有効 | 
-nam | ドア開けても1分間ウィンドウ停止しない | nicht_aktiv : 有効
-
-### SONDERTASTE_PANIKALARM : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リモコンボタン3長押しでアラーム&ウィンドウクローズ | panikalarm : 有効<br>nicht_aktiv : 無効
-nam | リモコントランクボタン長押し | panikalarm : アラーム
+item | description | source | values | 2014JCW | 2013S
+-- | -- | -- | -- | -- | --
+KOMFORTSCHLIESSUNG_FB | ロック長押しでウィンドウクローズ機能 | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv
+KMFRT_SCHLIESSEN | リモコンキー長押し時間 | NCSD | x100ミリ秒 |  | 00
+KMFRT_SCHL_VORNE | 自動ウィンドウクローズ遅延時間（フロント） | NCSD | x100ミリ秒 |  | 05
+KMFRT_OEFF_HINTEN | 自動ウィンドウクローズ遅延時間（リア） | NCSD | x100ミリ秒 |  | 05
+ER_KEYOUT_AUTOVR | キー抜去でロック解除機能 | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+SEL_ZV_SENDER_[1\|2\|3\|4] | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | NCSD<br>car | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+FH_ABSCHALTKRITERIUM | ドアオープン後のパワーウィンドウ動作 | NCSD<br>car<br>nam | aktiv: 無効<br>nicht_aktiv: ドアが閉じるまで有効 |  | aktiv -> nicht_aktiv
+SONDERTASTE_PANIKALARM | リモコンボタン3長押しでアラーム&ウィンドウクローズ | NCSD<br>nam | panikalarm: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 
 ## FRM（バルブチェック系）
+item | description | source | values | 2014JCW | 2013S
+-- | -- | -- | -- | -- | --
+KALTUE_SL_1_M1_14_M2_41 | ポジションランプ1（コールド） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WARMUE_SL_1_M1_14_M2_41 | ポジションランプ1（ホット） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+KALTUE_SL_2_M1_16_M1_18 | ポジションランプ2（コールド） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WARMUE_SL_2_M1_16_M1_18 | ポジションランプ2（ホット） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+KALTUE_AL_M1_6_M2_38 | ロービーム（コールド） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WARMUE_AL_M1_6_M2_38 | ロービーム（ホット） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+KALTUE_FL_M2_6_M1_04 | ハイビーム（コールド） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WARMUE_FL_M2_6_M1_4 | ハイビーム（ホット） | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+KALTUE_BL_M2_43_M2_9 | ブレーキ（コールド） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WARMUE_BL_M2_43_M2_9 | ブレーキ（ホット） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+KALTUE_BFD_M1_5_M1_37 | BrakeForceDisplay（コールド） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WARMUE_BFD_M1_5_M1_37 | BrakeForceDisplay（ホット） | NCSD<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+ |  | NCSD<br>car<br>nam | aktiv: 有効<br>nicht_aktiv: 無効 |  | 
 
-### KALTUE_SL_1_M1_14_M2_41 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ポジションランプ1（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ポジションランプ（コールド） | nicht_aktiv : 無効
 
-### WARMUE_SL_1_M1_14_M2_41 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ポジションランプ1（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ポジションランプ（ホット） | nicht_aktiv : 無効
 
-### KALTUE_SL_2_M1_16_M1_18 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ポジションランプ2（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ポジションランプ（コールド） | nicht_aktiv : 無効
-
-### WARMUE_SL_2_M1_16_M1_18 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ポジションランプ2（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ポジションランプ（ホット） | nicht_aktiv : 無効
-
-### KALTUE_AL_M1_6_M2_38 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ロービーム（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-car | ロービーム（コールド） | nicht_aktiv : 無効
-nam | ロービーム（コールド） | nicht_aktiv : 無効
-
-### WARMUE_AL_M1_6_M2_38 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ロービーム（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-car | ロービーム（ホット） | nicht_aktiv : 無効
-nam | ロービーム（ホット） | nicht_aktiv : 無効
-
-### KALTUE_FL_M2_6_M1_04 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ハイビーム（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-car | ハイビーム（コールド） | nicht_aktiv : 無効
-nam | ハイビーム（コールド） | nicht_aktiv : 無効
-
-### WARMUE_FL_M2_6_M1_4 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ハイビーム（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-car | ハイビーム（ホット） | nicht_aktiv : 無効
-nam | ハイビーム（ホット） | nicht_aktiv : 無効
-
-### KALTUE_BL_M2_43_M2_9 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ブレーキ（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ブレーキ（コールド） | nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### WARMUE_BL_M2_43_M2_9 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ブレーキ（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ブレーキ（ホット） | nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（ホット） | nicht_aktiv : 無効
-
-### KALTUE_BFD_M1_5_M1_37 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | BrakeForceDisplay（コールド） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（コールド） | nicht_aktiv : 無効
-
-### WARMUE_BFD_M1_5_M1_37 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | BrakeForceDisplay（ホット） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ブレーキ＆ウィンカー（ホット） | nicht_aktiv : 無効
 
 ### KALTUE_FRA_V_M1_13_M2_40 : nicht_aktiv
 source | description | values
