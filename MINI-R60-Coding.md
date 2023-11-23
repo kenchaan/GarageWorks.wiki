@@ -20,7 +20,7 @@
 - car : https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/
 - nam : https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html
 
-:heavy_check_mark: : 現車実績
+:heavy_check_mark: : 現車(2013 S)実績
 
 ## ABG
 
@@ -29,7 +29,6 @@ source | description | values
 -- | -- | --
 **NCSD** | シートベルト警告（運転席） | aktiv : 有効<br>nicht_aktiv : 無効
 **me** | シートベルトアラーム | nicht_aktiv : 解除
-car | シートベルト警告（運転席） |  
 nam | シートベルト警告（運転席） | nicht_aktiv : 無効
 
 ### SBR_BEIFAHRER : aktiv
