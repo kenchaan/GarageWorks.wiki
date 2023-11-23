@@ -65,10 +65,6 @@ WARMUE_TFL_M2_1_M2_33 | デイライト（ホット） | aktiv: 有効<br>nicht_
 [KALTUE\|WARMUE]_SML_M2_8_M2_32 | SideMarkerLight | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]_IB_M1_35 | InteriorLight | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]_BLM_M1_40 | 不明 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE] |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE] |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE] |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE] |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 
 ## FRM（ウェルカムライト系）
 
