@@ -70,194 +70,61 @@ WARMUE_TFL_M2_1_M2_33 | デイライト（ホット） | aktiv: 有効<br>nicht_
 
 item | description |values | 2014JCW | 2013S
 -- | -- | -- | -- | --
- |  | aktiv: 有効<br>nicht_aktiv: 無効 |  | 
-
-### WL_DAUER : 14
-source | description | values
--- | -- | --
-**NCSD** | ウェルカムライト時間 | 秒
-
-### WL_SL_1 : soft_einschalten
-source | description | values
--- | -- | --
-**NCSD** | ポジションランプ1 | soft_einschalten : 有効<br>nicht_aktiv : 無効
-
-### WL_SL_2 : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ポジションランプ2 | soft_einschalten : 有効<br>nicht_aktiv : 無効
-nam | ポジション2？ | soft_einschalten : 有効<br>hart_einschalten : 有効
-
-### WL_AL : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ロービーム | soft_einschalten : 有効<br>nicht_aktiv : 無効
-nam | ロービーム | soft_einschalten : 有効
-
-### WL_FL : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ハイビーム | soft_einschalten : 有効<br>nicht_aktiv : 無効
-nam | ハイビーム | soft_einschalten : 有効
-
-### WL_BL : soft_einschalten
-source | description | values
--- | -- | --
-**NCSD** | ブレーキランプ | soft_einschalten : 有効<br>nicht_aktiv : 無効
-
-### WL_BFD : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | BrakeForceDisplay | soft_einschalten : 有効<br>hart_einschalten : 有効<br>nicht_aktiv : 無効
-
-### :heavy_check_mark: WL_FRA_V : nicht_aktiv :arrow_right: soft_einschalten
-source | description | values
--- | -- | --
-**NCSD** | フロントウィンカー | soft_einschalten : 有効<br>nicht_aktiv : 無効
-
-### WL_FRA_H : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リアウィンカー | soft_einschalten : 有効<br>nicht_aktiv : 無効
-
-### :heavy_check_mark: WL_NSW : nicht_aktiv :arrow_right: soft_einschalten
-source | description | values
--- | -- | --
-**NCSD** | フロントフォグ | soft_einschalten : 有効<br>nicht_aktiv : 無効
-**me** | フロントフォグ | soft_einschalten : 有効
-nam | フロントフォグ | soft_einschalten : 有効
-
-### WL_NSL : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | リアフォグ | soft_einschalten : 有効<br>nicht_aktiv : 無効
-nam | リアフォグ | soft_einschalten : 有効
-
-### WL_KZL : soft_einschalten
-source | description | values
--- | -- | --
-**NCSD** | ナンバー灯 | soft_einschalten : 有効<br>nicht_aktiv : 無効
-nam | ナンバー灯 | soft_einschalten : 有効
-
-### WL_POL : soft_einschalten
-source | description | values
--- | -- | --
-**NCSD** | corner light<br>サイドウィンカー？ | soft_einschalten : 有効<br>nicht_aktiv : 無効
-nam | コーナーランプ | soft_einschalten : 有効
+WL_DAUER | ウェルカムライト時間 | x1秒 |  | 14
+WL_SL_1 | ポジションランプ1 | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | soft_einschalten
+WL_SL_2 | ポジションランプ2 | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WL_AL | ロービーム | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WL_FL | ハイビーム | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WL_BL | ブレーキランプ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | soft_einschalten
+WL_BFD | BrakeForceDisplay | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WL_FRA_V | フロントウィンカー | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> soft_einschalten
+WL_FRA_H | リアウィンカー | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WL_NSW | フロントフォグ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> soft_einschalten
+WL_NSL | リアフォグ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+WL_KZL | ナンバー灯 | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | soft_einschalten
+WL_POL | コーナーランプ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | soft_einschalten
 
 ## FRM（デイライト）
 
-### :heavy_check_mark: VERHALTEN_DRL_TFL_3R : drl_s :arrow_right: drl_tfl_off :arrow_right: drl_s
-source | description | values
--- | -- | --
-**NCSD** | デイライト | drl_tfl_off : 無効<br>drl_s : USA（dedicated light）<br>drl_h : USA（ハイビーム）<br>drl_l : USA（ロービーム）<br>tfl_s : EU（dedicated light）
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+VERHALTEN_DRL_TFL_3R | デイライト | drl_tfl_off: 無効<br>drl_s: USA（dedicated light）<br>drl_h: USA（ハイビーム）<br>drl_l: USA（ロービーム）<br>tfl_s: EU（dedicated light） |  | drl_s -> drl_tfl_off -> drl_s
+ |  |  |  | 
 
 ## FRM（その他）
 
-### :heavy_check_mark: MIND_ANZ_ZYKL_TIPP_BLK[|_1|_2|_3] : 03 :arrow_right: 05
-source | description | values
--- | -- | --
-**NCSD** | ワンタッチターンシグナル | 回数
-**me** | ワンタッチターンシグナル回数変更 | 03 : 3回<br>05 : 5回
-
-### :heavy_check_mark: SIDEMARKER_US_MIT_FRA_V : nicht_aktiv :arrow_right: aktiv
-source | description | values
--- | -- | --
-**NCSD** | サイドマーカー（フロントウィンカー） | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ウィンカーポジション | aktiv : 有効
-
-### :heavy_check_mark: PWM_FRA_V_FKT_SIDEMARKER : 1000 :arrow_right: 0AAA
-source | description | values
--- | -- | --
-**NCSD** | サイドマーカー（フロントウィンカー）PWM | 電圧
-**me** | ウィンカーポジション照度 | 1000 : 0%<br>0AAA : 12V
-
-### ASP_KOMFORT_EINKLAPP : aktiv
-source | description | values
--- | -- | --
-**NCSD** | ミラー格納 | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | リモコンキーでドアミラー格納 | aktiv : 有効
-
-### FH_TUERAUF_STOP_MAUT_3R : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ドアオープン時のワンタッチウィンドウ停止 | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | ドアオープンでもウィンドウクローズ | nicht_aktiv : 有効
-
-### DOPPELBLINKIMPULS_WARNBLK : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ダブルブリンクハザード | : aktiv : 有効<br>nicht_aktiv : 無効
-car | ダブルブリンクハザード | 
-nam | ダブルブリンクハザード | aktiv : 有効
-
-### FL_UND_NSW_NICHT_GLEICHZ : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ハイビーム時のフォグ消灯 | aktiv : 有効<br>nicht_aktiv : 無効
-car | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
-nam | ハイビーム時のフォグ | nicht_aktiv : ハイビーム点灯時もフォグON
-
-### LH_UND_NSW_NICHT_GLEICHZ : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | パッシング時のフォグ消灯 | aktiv : 有効<br>nicht_aktiv : 無効
-car | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
-nam | パッシング時のフォグ | nicht_aktiv : パッシング時もフォグON
-
-### :heavy_check_mark: SL_FKT_MIT_NSW : nicht_aktiv :arrow_right: aktiv :arrow_right: nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ポジションランプでのフォグ | aktiv : 有効<br>nicht_aktiv : 無効
-**me** | フォグライトスモール連動 | aktiv : 有効
-car | フォグライトスモール連動 | aktiv : 有効
-nam | フォグライトスモール連動 | aktiv : 有効
-
-### FH_MAUT_ZU_FAT_ENABLE : aktiv
-source | description | values
--- | -- | --
-**NCSD** | 運転席ワンタッチウィンドウクローズ | aktiv : 有効<br>nicht_aktiv : 無効
-car | 運転席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
-
-### FH_MAUT_ZU_BFT_ENABLE : aktiv
-source | description | values
--- | -- | --
-**NCSD** | 助手席ワンタッチウィンドウクローズ | aktiv : 有効<br>nicht_aktiv : 無効
-car | 助手席ワンタッチウィンドウ | aktiv : 有効<br>nicht_aktiv : 無効
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+MIND_ANZ_ZYKL_TIPP_BLK[\|_1\|_2\|_3] | ワンタッチターンシグナル | x1回 | 03 -> 05 | 03 -> 05
+SIDEMARKER_US_MIT_FRA_V | ウィンカーポジション（フロントウィンカー） | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv
+PWM_FRA_V_FKT_SIDEMARKER | ウィンカーポジション（フロントウィンカー）照度 | 1000: 0%<br>0AAA: 12V | 1000 -> 0AAA | 1000 -> 0AAA
+ASP_KOMFORT_EINKLAPP | リモコンキーでドアミラー格納 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+FH_TUERAUF_STOP_MAUT_3R | ドアオープン時のワンタッチウィンドウ停止 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
+DOPPELBLINKIMPULS_WARNBLK | ダブルブリンクハザード | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+FL_UND_NSW_NICHT_GLEICHZ | ハイビーム時のフォグ消灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+LH_UND_NSW_NICHT_GLEICHZ | パッシング時のフォグ消灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+SL_FKT_MIT_NSW | ポジションランプでのフォグ連動 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv -> nicht_aktiv
+FH_MAUT_ZU_FAT_ENABLE | 運転席ワンタッチウィンドウクローズ | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+FH_MAUT_ZU_BFT_ENABLE | 助手席ワンタッチウィンドウクローズ  | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
 
 ## IHKA
 
-### KLIMA_MIT_AUTO : aktiv
-source | description | values
--- | -- | --
-car | 空調AUTO時エアコン動作有無 | 
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+KLIMA_MIT_AUTO | 空調AUTO時エアコン動作有無 |  |  | aktiv
 
 ## KOMBI
 
-### SCHALT_PKT_DAUERHAFT : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | 常にギアシフト表示 | aktiv : 有効<br>nicht_aktiv : 無効
-car | 推奨シフト | aktiv : 有効
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+SCHALT_PKT_DAUERHAFT | 常にギアシフト表示 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+DIG_SPEED_PERMANENT | 常にデジタル速度表示 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+BC_V_KORREKTUR | 速度表示補正 | aktiv: 有効<br>nicht_aktiv: 無効<br>※ |  | aktiv -> nicht_aktiv
+BC_DIGITAL_V_KORREKTUR | デジタル速度表示補正 | aktiv: 有効<br>nicht_aktiv: 無効<br>※ |  | aktiv -> nicht_aktiv
+CC_ZUENDSCHLUESSEL | ドアオープン時キー警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+CC_TEMPERATURWARNUNG | 温度警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv
 
-### DIG_SPEED_PERMANENT : aktiv
-source | description | values
--- | -- | --
-**NCSD** | 常にデジタル速度表示 | aktiv : 有効<br>nicht_aktiv : 無効
-car | デジタル速度表示 | aktiv : 常に表示？
-nam | デジタル速度表示 | aktiv : 常に表示
-
-### :heavy_check_mark: BC_V_KORREKTUR : aktiv :arrow_right: nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | 速度表示補正 | aktiv : 有効<br>nicht_aktiv : 無効
-
-### :heavy_check_mark: BC_DIGITAL_V_KORREKTUR : aktiv :arrow_right: nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | デジタル速度表示補正 | aktiv : 有効<br>nicht_aktiv : 無効
-car | 速度表示 | aktiv : 2-7 MPH 増し<br>nicht_aktiv : 正確
-nam | 速度表示増し | nicht_aktiv : 無効
+### ※ 速度表示補正の動作
 
 @2000rpm | aktiv | nicht_aktiv
 -- | -- | --
@@ -266,54 +133,18 @@ nam | 速度表示増し | nicht_aktiv : 無効
 4速 | 59km/h | 56km/h
 5速 | 70km/h | 67km/h
 
-### CC_ZUENDSCHLUESSEL : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | ドアオープン時キー警告 | aktiv : 有効<br>nicht_aktiv : 無効
-car | ドアオープン警告 | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ドアオープン警告 | nicht_aktiv : 無効
-
-### :heavy_check_mark: CC_TEMPERATURWARNUNG : nicht_aktiv :arrow_right: aktiv
-source | description | values
--- | -- | --
-**NCSD** | 温度警告 | aktiv : 有効<br>nicht_aktiv : 無効
-car | 凍結警告 | nicht_aktiv : 無効
-
 ## RLS
 
-### FLC_SCHWELLWERT : wert_01
-source | description | values
--- | -- | --
-me | オートライト感度 | 
-
-### :heavy_check_mark: FLC_SCHWELLWERT_SATZ : wert_01 :arrow_right: wert_02
-source | description | values
--- | -- | --
-**NCSD** | オートライト感度 | wert_01 : 高感度<br>wert_02 : 通常<br>wert_03 : 超高感度<br>wert_04 : 高感度
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+FLC_SCHWELLWERT | オートライト感度 |  |  | wert_01
+FLC_SCHWELLWERT_SATZ | オートライト感度 |wert_01: 高感度<br>wert_02: 通常<br>wert_03: 超高感度<br>wert_04: 高感度  |  | wert_01 -> wert_02
 
 ## SPEG
 
-### MSA_TASTER_MEM_FUNKT : nicht_aktiv
-source | description | values
--- | -- | --
-**NCSD** | アイドリングストップ状態記憶 | aktiv : 有効<br>nicht_aktiv : 無効
-car | アイドリングストップ状態 | aktiv : 記憶する
-
-### FH_TIPP_AUF_BFTH : aktiv
-source | description | values
--- | -- | --
-**NCSD** | ワンタッチウィンドウオープン（助手席） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ワンタッチウィンドウクローズ（運転席/助手席） | nicht_aktiv : 無効
-
-### FH_TIPP_AUF_FATH : aktiv
-source | description | values
--- | -- | --
-**NCSD** | ワンタッチウィンドウオープン（運転席） | aktiv : 有効<br>nicht_aktiv : 無効
-nam | ワンタッチウィンドウクローズ（運転席/助手席） | nicht_aktiv : 無効
-
-### DWA_VERBAUT : aktiv
-source | description | values
--- | -- | --
-**NCSD** | アラームシステム装備 | aktiv : 有効<br>nicht_aktiv : 無効
-car | アラームシステム警告灯 | aktiv : 有効
-nam | アラームシステム | aktiv : 有効
+item | description |values | 2014JCW | 2013S
+-- | -- | -- | -- | --
+MSA_TASTER_MEM_FUNKT | アイドリングストップ状態記憶 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+FH_TIPP_AUF_FATH | ワンタッチウィンドウオープン（運転席） | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+FH_TIPP_AUF_BFTH | ワンタッチウィンドウオープン（助手席） | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+DWA_VERBAUT | アラームシステム装備 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
