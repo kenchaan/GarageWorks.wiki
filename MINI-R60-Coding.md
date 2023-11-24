@@ -52,16 +52,16 @@ item | description |values | 2014JCW | 2013S
 [KALTUE\|WARMUE]<br>_BFD_M1_5_M1_37 | BrakeForceDisplay | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]<br>_FRA_V_M1_13_M2_40 | フロントウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
 [KALTUE\|WARMUE]<br>_FRA_H_M2_45_M1_12 | リアウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
-[KALTUE\|WARMUE]<br>_FRA_Z_M1_11_M2_44 | サイドウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv | nicht_aktiv
+[KALTUE\|WARMUE]<br>_FRA_Z_M1_11_M2_44 | サイドウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
 [KALTUE\|WARMUE]<br>_NSW_M2_37_M1_3_C33 | フォグランプ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]<br>_NSL_L_M2_51 | リアフォグ左 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]<br>_NSL_R_M1_10 | リアフォグ右 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]<br>_RFS_L_M2_47 | バックランプ左 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]<br>_RFS_R_M1_9 | バックランプ右 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE]<br>_KZL_M2_49 | ナンバー灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]<br>_KZL_M2_49 | ナンバー灯 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
 KALTUE_TFL_M1_1_M1_33 | デイライト（コールド） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 WARMUE_TFL_M2_1_M2_33 | デイライト（ホット） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-[KALTUE\|WARMUE]<br>_POL_M2_50_M1_8 | コーナーランプ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+[KALTUE\|WARMUE]<br>_POL_M2_50_M1_8 | コーナーランプ | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
 [KALTUE\|WARMUE]<br>_SML_M2_8_M2_32 | SideMarkerLight | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]<br>_IB_M1_35 | InteriorLight | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 [KALTUE\|WARMUE]<br>_BLM_M1_40 | 不明 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
@@ -79,7 +79,7 @@ WL_BL | ブレーキランプ | soft_einschalten: 有効<br>nicht_aktiv: 無効 
 WL_BFD | BrakeForceDisplay | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 WL_FRA_V | フロントウィンカー | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> soft_einschalten
 WL_FRA_H | リアウィンカー | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
-WL_NSW | フロントフォグ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> soft_einschalten
+WL_NSW | フロントフォグ | soft_einschalten: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> soft_einschalten | nicht_aktiv -> soft_einschalten
 WL_NSL | リアフォグ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 WL_KZL | ナンバー灯 | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | soft_einschalten
 WL_POL | コーナーランプ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | soft_einschalten
@@ -98,7 +98,7 @@ item | description |values | 2014JCW | 2013S
 MIND_ANZ_ZYKL_TIPP_BLK[\|_1\|_2\|_3] | ワンタッチターンシグナル | x1回 | 03 -> 05 | 03 -> 05
 SIDEMARKER_US_MIT_FRA_V | ウィンカーポジション（フロントウィンカー） | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv
 PWM_FRA_V_FKT_SIDEMARKER | ウィンカーポジション（フロントウィンカー）照度 | 1000: 0%<br>0AAA: 12V | 1000 -> 0AAA | 1000 -> 0AAA
-ASP_KOMFORT_EINKLAPP | リモコンキーでドアミラー格納 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+ASP_KOMFORT_EINKLAPP | リモコンキーでドアミラー格納 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv
 FH_TUERAUF_STOP_MAUT_3R | ドアオープン時のワンタッチウィンドウ停止 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv
 DOPPELBLINKIMPULS_WARNBLK | ダブルブリンクハザード | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 FL_UND_NSW_NICHT_GLEICHZ | ハイビーム時のフォグ消灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
