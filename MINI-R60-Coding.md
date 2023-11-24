@@ -15,9 +15,9 @@
 
 [[Not found in my R60]]
 
-- **NCSD** : NCS Dummy
-- car : https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/
-- nam : https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html
+- NCS Dummy
+- https://www.car-auto-repair.com/how-tobmw-mini-r56-coding-guide/
+- https://www.northamericanmotoring.com/forums/electrical/220183-countryman-specific-coding-r60-guide.html
 
 ## ABG
 
@@ -119,8 +119,8 @@ item | description |values | 2014JCW | 2013S
 -- | -- | -- | -- | --
 SCHALT_PKT_DAUERHAFT | 常にギアシフト表示 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 DIG_SPEED_PERMANENT | 常にデジタル速度表示 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
-BC_V_KORREKTUR | 速度表示補正 | aktiv: 有効<br>nicht_aktiv: 無効<br>※ |  | aktiv -> nicht_aktiv
-BC_DIGITAL_V_KORREKTUR | デジタル速度表示補正 | aktiv: 有効<br>nicht_aktiv: 無効<br>※ |  | aktiv -> nicht_aktiv
+BC_V_KORREKTUR | 速度表示補正※ | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv -> nicht_aktiv
+BC_DIGITAL_V_KORREKTUR | デジタル速度表示補正※ | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv -> nicht_aktiv
 CC_ZUENDSCHLUESSEL | ドアオープン時キー警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 CC_TEMPERATURWARNUNG | 温度警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv
 
