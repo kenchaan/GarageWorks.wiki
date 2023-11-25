@@ -89,14 +89,14 @@ WL_POL | コーナーランプ | soft_einschalten: 有効<br>nicht_aktiv: 無効
 item | description |values | 2014JCW | 2013S
 -- | -- | -- | -- | --
 VERHALTEN_DRL_TFL_3R | デイライト | drl_tfl_off: 無効<br>drl_s: USA（dedicated light）<br>drl_h: USA（ハイビーム）<br>drl_l: USA（ロービーム）<br>tfl_s: EU（dedicated light） |  | drl_s -> drl_tfl_off -> drl_s
-DRL_TFL_MIT_KZL | デイライトのナンバー灯 |  |  | nicht_aktiv
-DRL_TFL_MIT_SL_1 | デイライトのフェンダーマーカー |  |  | nicht_aktiv
-DRL_TFL_MIT_SL_2 | デイライトのテールライト下部 |  |  | nicht_aktiv
-DRL_TFL_MIT_BL | デイライトのテールライト上部 |  |  | nicht_aktiv
-DRL_TFL_MIT_SML_3R | デイライトのタウンライト |  |  | aktiv
-DRL_TFL_MIT_BLK_V_GED | デイライトのウィンカー（フロント） |  |  | nicht_aktiv
-DRL_TFL_MIT_NSW | デイライトのフロントフォグ |  |  | nicht_aktiv
-DRL_TFL_MIT_BFD | デイライトのBrakeForceDisplay |  |  | nicht_aktiv
+DRL_TFL_MIT_KZL | デイライトのナンバー灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+DRL_TFL_MIT_SL_1 | デイライトのフェンダーマーカー | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+DRL_TFL_MIT_SL_2 | デイライトのテールライト下部 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+DRL_TFL_MIT_BL | デイライトのテールライト上部 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+DRL_TFL_MIT_SML_3R | デイライトのタウンライト | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+DRL_TFL_MIT_BLK_V_GED | デイライトのウィンカー（フロント） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+DRL_TFL_MIT_NSW | デイライトのフロントフォグ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
+DRL_TFL_MIT_BFD | デイライトのBrakeForceDisplay | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 
 ## FRM（その他）
 
