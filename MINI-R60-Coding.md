@@ -146,6 +146,7 @@ item | description |values | 2014JCW | 2013S
 -- | -- | -- | -- | --
 FLC_SCHWELLWERT | オートライト感度 |  |  | wert_01
 FLC_SCHWELLWERT_SATZ | オートライト感度 | wert_01: 高感度<br>wert_02: 通常<br>wert_03: 超高感度<br>wert_04: 高感度<br>wert_01: Sensitive<br>wert_02: Normal<br>wert_03: Slower<br>wert_04: VeryVeryHigh  |  | wert_01 -> wert_02
+DEF_FLC_SCHWELLWERT_SATZ | オートライト感度 |  |  | 
 
 ## SPEG
 
