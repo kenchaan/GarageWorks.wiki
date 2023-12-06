@@ -113,6 +113,8 @@ LH_UND_NSW_NICHT_GLEICHZ | パッシング時のフォグ消灯 | aktiv: 有効<
 SL_FKT_MIT_NSW | ポジションランプでのフォグ連動 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv -> nicht_aktiv
 FH_MAUT_ZU_FAT_ENABLE | 運転席ワンタッチウィンドウクローズ | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
 FH_MAUT_ZU_BFT_ENABLE | 助手席ワンタッチウィンドウクローズ  | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv
+LED_BLINKER_VORNE | ⚠️ LEDウィンカー（フロント） |  |  | nicht_aktiv
+LED_BLINKER_HINTEN | ⚠️ LEDウィンカー（リア） |  |  | nicht_aktiv
 
 ## IHKA
 
