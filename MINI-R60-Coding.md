@@ -119,6 +119,7 @@ FH_MAUT_ZU_BFT_ENABLE | 助手席ワンタッチウィンドウクローズ  | a
 item | description |values | 2014JCW | 2013S
 -- | -- | -- | -- | --
 KLIMA_MIT_AUTO | 空調AUTO時エアコン動作有無 |  |  | aktiv
+AUTO_MAN_REC_RESET | ⚠️ エアコン設定記憶？外気導入記憶？ | aktiv: 初期化<br>nicht_aktiv: 記憶 |  | aktiv
 
 ## KOMBI
 
