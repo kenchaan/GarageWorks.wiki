@@ -134,6 +134,8 @@ BC_V_KORREKTUR | 速度表示補正※ | aktiv: 有効<br>nicht_aktiv: 無効 | 
 BC_DIGITAL_V_KORREKTUR | デジタル速度表示補正※ | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv -> nicht_aktiv
 CC_ZUENDSCHLUESSEL | ドアオープン時キー警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv
 CC_TEMPERATURWARNUNG | 温度警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv
+TAG_LICHT_AN | デイライトON | aktiv: 有効<br>nicht_aktiv: 無効<br>TAG_LICHT_AUSと同時aktivでBCに表示 |  | aktiv
+TAG_LICHT_AUS | デイライトOFF | aktiv: 有効<br>nicht_aktiv: 無効<br>TAG_LICHT_ANと同時aktivでBCに表示 |  | aktiv
 
 ### ※ 速度表示補正の動作
 
