@@ -118,13 +118,13 @@ item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
 MIND_ANZ_ZYKL_TIPP_BLK[\|_1\|_2\|_3] | ワンタッチターンシグナル | x1回 | 0x03 -> 0x05 | 0x03 -> 0x05 | 0x03
 SIDEMARKER_US_MIT_FRA_V | ウィンカーポジション（フロントウィンカー） | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv -> nicht_aktiv | nicht_aktiv -> aktiv | nicht_aktiv
-PWM_FRA_V_FKT_SIDEMARKER | ウィンカーポジション（フロントウィンカー）照度 | 1000: 0%<br>0AAA: 12V | 0x1000 -> 0x0AAA -> 0x06AA | 0x1000 -> 0x0AAA | 
+PWM_FRA_V_FKT_SIDEMARKER | ウィンカーポジション（フロントウィンカー）照度 | 1000: 0%<br>0AAA: 12V | 0x1000 -> 0x0AAA | 0x1000 -> 0x0AAA -> 0x06AA | 
 ASP_KOMFORT_EINKLAPP | リモコンキーでドアミラー格納 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv
 FH_TUERAUF_STOP_MAUT_3R | ドアオープン時のワンタッチウィンドウ停止 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv
 DOPPELBLINKIMPULS_WARNBLK | ダブルブリンクハザード | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 FL_UND_NSW_NICHT_GLEICHZ | ハイビーム時のフォグ消灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 LH_UND_NSW_NICHT_GLEICHZ | パッシング時のフォグ消灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
-SL_FKT_MIT_NSW | ポジションランプでのフォグ連動 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv -> nicht_aktiv | aktiv
+SL_FKT_MIT_NSW | ポジションランプでのフォグ連動 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv | aktiv
 FH_MAUT_ZU_FAT_ENABLE | 運転席ワンタッチウィンドウクローズ | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 FH_MAUT_ZU_BFT_ENABLE | 助手席ワンタッチウィンドウクローズ  | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 LED_BLINKER_VORNE | ⚠️ LEDウィンカー（フロント） |  |  | nicht_aktiv | nicht_aktiv
