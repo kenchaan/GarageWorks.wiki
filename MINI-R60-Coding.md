@@ -35,7 +35,7 @@
 
 item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
-SBR_FAHRER | シートベルト警告（運転席） | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv | aktiv
+SBR_FAHRER | シートベルト警告（運転席） | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv -> nicht_aktiv | aktiv
 SBR_BEIFAHRER | シートベルト警告（助手席） | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 CC_GURTWARNUNG | 起動時シートベルト警告通知 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | aktiv | aktiv
  
