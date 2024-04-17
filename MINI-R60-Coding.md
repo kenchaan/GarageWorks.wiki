@@ -43,13 +43,13 @@ CC_GURTWARNUNG | 起動時シートベルト警告通知 | aktiv: 有効<br>nich
 
 item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
-KOMFORTSCHLIESSUNG_FB | ロック長押しでウィンドウクローズ機能 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv
+KOMFORTSCHLIESSUNG_FB | ロック長押しでウィンドウクローズ機能 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv -> aktiv
 KMFRT_SCHLIESSEN | リモコンキー長押し時間 | x100ミリ秒 |  | 0x00 | 0x0F
 KMFRT_SCHL_VORNE | 自動ウィンドウクローズ遅延時間（フロント） | x100ミリ秒 |  | 0x05 | 0x05
 KMFRT_OEFF_HINTEN | 自動ウィンドウクローズ遅延時間（リア） | x100ミリ秒 |  | 0x05 | 0x05
 ER_KEYOUT_AUTOVR | キー抜去でロック解除機能 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 SEL_ZV_SENDER_[1\|2\|3\|4] | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
-FH_ABSCHALTKRITERIUM | ドアオープン後のパワーウィンドウ動作 | aktiv: 無効<br>nicht_aktiv: ドアが閉じるまで有効 |  | aktiv -> nicht_aktiv | aktiv
+FH_ABSCHALTKRITERIUM | ドアオープン後のパワーウィンドウ動作 | aktiv: 無効<br>nicht_aktiv: ドアが閉じるまで有効 |  | aktiv -> nicht_aktiv | aktiv -> nicht_aktiv
 SONDERTASTE_PANIKALARM | リモコンボタン3長押しでアラーム&ウィンドウクローズ | panikalarm: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 
 ## FRM
@@ -146,9 +146,9 @@ DIG_SPEED_PERMANENT | 常にデジタル速度表示 | aktiv: 有効<br>nicht_ak
 BC_V_KORREKTUR | 速度表示補正※ | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv -> nicht_aktiv | aktiv
 BC_DIGITAL_V_KORREKTUR | デジタル速度表示補正※ | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv -> nicht_aktiv | aktiv
 CC_ZUENDSCHLUESSEL | ドアオープン時キー警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
-CC_TEMPERATURWARNUNG | 温度警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv | nicht_aktiv
-TAG_LICHT_AN | デイライトON | aktiv: 有効<br>nicht_aktiv: 無効<br>TAG_LICHT_AUSと同時aktivでBCに表示 |  | aktiv | nicht_aktiv
-TAG_LICHT_AUS | デイライトOFF | aktiv: 有効<br>nicht_aktiv: 無効<br>TAG_LICHT_ANと同時aktivでBCに表示 |  | aktiv | nicht_aktiv
+CC_TEMPERATURWARNUNG | 温度警告 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv
+TAG_LICHT_AN | デイライトON | aktiv: 有効<br>nicht_aktiv: 無効<br>TAG_LICHT_AUSと同時aktivでBCに表示 |  | aktiv | nicht_aktiv -> aktiv
+TAG_LICHT_AUS | デイライトOFF | aktiv: 有効<br>nicht_aktiv: 無効<br>TAG_LICHT_ANと同時aktivでBCに表示 |  | aktiv | nicht_aktiv -> aktiv
 
 ### ※ 速度表示補正の動作
 
