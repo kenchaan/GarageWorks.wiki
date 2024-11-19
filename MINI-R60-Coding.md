@@ -163,7 +163,7 @@ TAG_LICHT_AUS | デイライトOFF | aktiv: 有効<br>nicht_aktiv: 無効<br>TAG
 
 item | description | values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
-KONFIG_RLS_REGEN | 雨が降ったらオートライト点灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
+KONFIG_RLS_REGEN | 雨が降ったらオートライト点灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv -> nicht_aktiv | aktiv
 KONFIG_RLS_GESCHW | 高速でオートライト点灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 FLC_SCHWELLWERT | オートライト感度 |  |  | wert_01 | wert_01
 FLC_SCHWELLWERT_SATZ | オートライト感度 | wert_01: Sensitive<br>wert_02: Normal<br>wert_03: Slower<br>(wert_04)  |  | wert_01 -> ⚠️ wert_02 | wert_01
