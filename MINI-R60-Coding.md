@@ -43,6 +43,7 @@ CC_GURTWARNUNG | 起動時シートベルト警告通知 | aktiv: 有効<br>nich
 
 item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
+KOMFORTOEFFNUNG_FB | (アンロック長押しで)ウィンドウオープン機能 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | 
 KOMFORTSCHLIESSUNG_FB | ロック長押しでウィンドウクローズ機能 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv -> aktiv
 KMFRT_SCHLIESSEN | リモコンキー長押し時間 | x100ミリ秒 |  | 0x00 | 0x0F
 KMFRT_SCHL_VORNE | 自動ウィンドウクローズ遅延時間（フロント） | x100ミリ秒 |  | 0x05 | 0x05
