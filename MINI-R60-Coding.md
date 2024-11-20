@@ -51,6 +51,8 @@ ER_KEYOUT_AUTOVR | キー抜去でロック解除機能 | aktiv: 有効<br>nicht
 SEL_ZV_SENDER_[1\|2\|3\|4] | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 FH_ABSCHALTKRITERIUM | ドアオープン後のパワーウィンドウ動作 | aktiv: 無効<br>nicht_aktiv: ドアが閉じるまで有効 |  | aktiv -> nicht_aktiv | aktiv -> nicht_aktiv
 SONDERTASTE_PANIKALARM | リモコンボタン3長押しでアラーム&ウィンドウクローズ | panikalarm: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
+ANLASSERSPERRE_KPS | クラッチペダルを踏んでエンジンスタート | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv |
+ANLASSSPERRE_BLS | ブレーキペダルを踏んでエンジンスタート | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv |
 
 ## FRM
 ### バルブチェック系
