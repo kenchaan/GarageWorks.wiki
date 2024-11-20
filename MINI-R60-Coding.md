@@ -43,10 +43,10 @@ CC_GURTWARNUNG | 起動時シートベルト警告通知 | aktiv: 有効<br>nich
 
 item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
-KOMFORTOEFFNUNG_FB | (アンロック長押しで)ウィンドウオープン機能 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | 
+KOMFORTOEFFNUNG_FB | (アンロック長押しで)ウィンドウオープン機能 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 KOMFORTSCHLIESSUNG_FB | ロック長押しでウィンドウクローズ機能 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv -> aktiv
 KMFRT_SCHLIESSEN | ロック時リモコンキー長押し時間 | x100ミリ秒 |  | 0x00(0s) -> 0x05(0.5s) | 0x0F(1.5s)
-KMFRT_OEFFNEN | アンロック時リモコンキー長押し時間 | x100ミリ秒 |  | 0x19(2.5s) -> 0x05(0.5s) | 
+KMFRT_OEFFNEN | アンロック時リモコンキー長押し時間 | x100ミリ秒 |  | 0x19(2.5s) -> 0x05(0.5s) | 0x19(2.5s)
 KMFRT_SCHL_VORNE | 自動ウィンドウクローズ遅延時間（フロント） | x100ミリ秒 |  | 0x05(0.5s) -> 0x01(0.1s) | 0x05(0.5s)
 KMFRT_OEFF_HINTEN | 自動ウィンドウオープン遅延時間（リア） | x100ミリ秒 |  | 0x05(0.5s) -> 0x01(0.1s) | 0x05(0.5s)
 ER_KEYOUT_AUTOVR | キー抜去でロック解除機能 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
