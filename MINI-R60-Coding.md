@@ -181,4 +181,4 @@ MSA_TASTER_MEM_FUNKT | アイドリングストップ状態記憶 | aktiv: 有�
 FH_TIPP_AUF_FATH | ワンタッチウィンドウオープン（運転席） | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 FH_TIPP_AUF_BFTH | ワンタッチウィンドウオープン（助手席） | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 DWA_VERBAUT | アラームシステム装備 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | nicht_aktiv
-SCHEINWERFERREINIGUNG | ヘッドライトクリーニング | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | 
+SCHEINWERFERREINIGUNG | ヘッドライトクリーニング | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
