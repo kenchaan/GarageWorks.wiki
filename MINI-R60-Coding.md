@@ -45,10 +45,10 @@ item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
 KOMFORTOEFFNUNG_FB | (アンロック長押しで)ウィンドウオープン機能 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 KOMFORTSCHLIESSUNG_FB | ロック長押しでウィンドウクローズ機能 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv -> aktiv
-KMFRT_SCHLIESSEN | ロック時リモコンキー長押し時間 | x100ミリ秒 |  | 0x00 -> 0x05 | 0x0F
-KMFRT_OEFFNEN | アンロック時リモコンキー長押し時間 | x100ミリ秒 |  | 0x19 -> 0x05 | 0x19
-KMFRT_SCHL_VORNE | 自動ウィンドウクローズ遅延時間（フロント） | x100ミリ秒 |  | 0x05 -> 0x01 | 0x05
-KMFRT_OEFF_HINTEN | 自動ウィンドウオープン遅延時間（リア） | x100ミリ秒 |  | 0x05 -> 0x01 | 0x05
+KMFRT_SCHLIESSEN | ロック時リモコンキー長押し時間 | x100ミリ秒 |  | 0x00 -> 0x05 | 0x0F -> 0x00
+KMFRT_OEFFNEN | アンロック時リモコンキー長押し時間 | x100ミリ秒 |  | 0x19 -> 0x05 | 0x19 -> 0x05
+KMFRT_SCHL_VORNE | 自動ウィンドウクローズ遅延時間（フロント） | x100ミリ秒 |  | 0x05 -> 0x01 | 0x05 -> 0x01
+KMFRT_OEFF_HINTEN | 自動ウィンドウオープン遅延時間（リア） | x100ミリ秒 |  | 0x05 -> 0x01 | 0x05 -> 0x01
 ER_KEYOUT_AUTOVR | キー抜去でロック解除機能 | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | aktiv
 SEL_ZV_SENDER_[1\|2\|3\|4] | アンロック1回で運転席のみ、2回ですべて（キーごとに設定） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 FH_ABSCHALTKRITERIUM | ドアオープン後のパワーウィンドウ動作 | aktiv: 無効<br>nicht_aktiv: ドアが閉じるまで有効 |  | aktiv -> nicht_aktiv | aktiv -> nicht_aktiv
@@ -106,12 +106,12 @@ WL_POL | コーナーランプ | soft_einschalten: 有効<br>nicht_aktiv: 無効
 
 item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
-VERHALTEN_DRL_TFL_3R | デイライト | drl_tfl_off: 無効<br>drl_s: USA（dedicated light）<br>drl_h: USA（ハイビーム）<br>drl_l: USA（ロービーム）<br>tfl_s: EU（dedicated light） |  | drl_s -> drl_tfl_off -> drl_s | drl_tfl_off
+VERHALTEN_DRL_TFL_3R | デイライト | drl_tfl_off: 無効<br>drl_s: USA（dedicated light）<br>drl_h: USA（ハイビーム）<br>drl_l: USA（ロービーム）<br>tfl_s: EU（dedicated light） |  | drl_s -> drl_tfl_off -> drl_s | drl_tfl_off -> drl_s
 DRL_TFL_MIT_KZL | デイライトのナンバー灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 DRL_TFL_MIT_SL_1 | デイライトのフェンダーマーカー | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 DRL_TFL_MIT_SL_2 | デイライトのテールライト下部 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 DRL_TFL_MIT_BL | デイライトのテールライト上部 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
-DRL_TFL_MIT_SML_3R | デイライトのシティライト | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | nicht_aktiv
+DRL_TFL_MIT_SML_3R | デイライトのシティライト | aktiv: 有効<br>nicht_aktiv: 無効 |  | aktiv | nicht_aktiv -> aktiv
 DRL_TFL_MIT_BLK_V_GED | デイライトのウィンカー（フロント） | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 DRL_TFL_MIT_NSW | デイライトのフロントフォグ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 DRL_TFL_MIT_BFD | デイライトのBrakeForceDisplay | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
@@ -120,11 +120,11 @@ DRL_TFL_MIT_BFD | デイライトのBrakeForceDisplay | aktiv: 有効<br>nicht_a
 
 item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
-MIND_ANZ_ZYKL_TIPP_BLK[\|_1\|_2\|_3] | ワンタッチターンシグナル | x1回 | 0x03 -> 0x05 | 0x03 -> 0x05 | 0x03
+MIND_ANZ_ZYKL_TIPP_BLK[\|_1\|_2\|_3] | ワンタッチターンシグナル | x1回 | 0x03 -> 0x05 | 0x03 -> 0x05 | 0x03 -> 0x05
 SIDEMARKER_US_MIT_FRA_V | ウィンカーポジション（フロントウィンカー） | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv | nicht_aktiv
 PWM_FRA_V_FKT_SIDEMARKER | ウィンカーポジション（フロントウィンカー）照度 | 1000: 0%<br>06AA: 7.499V<br>0AAA: 12V | 0x1000 -> 0x0AAA | 0x1000 -> 0x0AAA -> 0x06AA | 0x1000
-ASP_KOMFORT_EINKLAPP | リモコンキーでドアミラー格納 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv
-FH_TUERAUF_STOP_MAUT_3R | ドアオープン時のワンタッチウィンドウ停止 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv
+ASP_KOMFORT_EINKLAPP | リモコンキーでドアミラー格納 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv -> aktiv
+FH_TUERAUF_STOP_MAUT_3R | ドアオープン時のワンタッチウィンドウ停止 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv -> nicht_aktiv
 DOPPELBLINKIMPULS_WARNBLK | ダブルブリンクハザード | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 FL_UND_NSW_NICHT_GLEICHZ | ハイビーム時のフォグ消灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 LH_UND_NSW_NICHT_GLEICHZ | パッシング時のフォグ消灯 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
