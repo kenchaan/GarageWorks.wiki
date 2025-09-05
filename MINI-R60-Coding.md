@@ -71,7 +71,7 @@ WARMUE_FL_M2_6_M1_4 | ハイビーム(ホット) | aktiv: 有効<br>nicht_aktiv:
 [KALTUE\|WARMUE]<br>_FRA_V_M1_13_M2_40 | フロントウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv
 [KALTUE\|WARMUE]<br>_FRA_H_M2_45_M1_12 | リアウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv
 [KALTUE\|WARMUE]<br>_FRA_Z_M1_11_M2_44 | サイドウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | nicht_aktiv
-[KALTUE\|WARMUE]<br>_NSW_M2_37_M1_3_C33 | フォグランプ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv | KALTUE: aktiv<br>WARMUE: nicht_aktiv
+[KALTUE\|WARMUE]<br>_NSW_M2_37_M1_3_C33 | フォグランプ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv -> nicht_aktiv | KALTUE: aktiv<br>WARMUE: nicht_aktiv
 [KALTUE\|WARMUE]<br>_NSL_L_M2_51 | リアフォグ左 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 [KALTUE\|WARMUE]<br>_NSL_R_M1_10 | リアフォグ右 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv | aktiv
 [KALTUE\|WARMUE]<br>_RFS_L_M2_47 | バックランプ左 | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | aktiv
