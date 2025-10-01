@@ -68,7 +68,7 @@ KALTUE_FL_M2_6_M1_04 | ハイビーム(コールド) | aktiv: 有効<br>nicht_ak
 WARMUE_FL_M2_6_M1_4 | ハイビーム(ホット) | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv | nicht_aktiv
 [KALTUE\|WARMUE]<br>_BL_M2_43_M2_9 | ブレーキ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 [KALTUE\|WARMUE]<br>_BFD_M1_5_M1_37 | BrakeForceDisplay | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
-[KALTUE\|WARMUE]<br>_FRA_V_M1_13_M2_40 | フロントウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv
+[KALTUE\|WARMUE]<br>_FRA_V_M1_13_M2_40 | フロントウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv -> nicht_aktiv
 [KALTUE\|WARMUE]<br>_FRA_H_M2_45_M1_12 | リアウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv
 [KALTUE\|WARMUE]<br>_FRA_Z_M1_11_M2_44 | サイドウィンカー | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | nicht_aktiv
 [KALTUE\|WARMUE]<br>_NSW_M2_37_M1_3_C33 | フォグランプ | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> aktiv -> nicht_aktiv | KALTUE: aktiv<br>WARMUE: nicht_aktiv
@@ -95,7 +95,7 @@ WL_AL | ロービーム | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | n
 WL_FL | ハイビーム | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 WL_BL | ブレーキランプ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | soft_einschalten | nicht_aktiv
 WL_BFD | BrakeForceDisplay | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
-WL_FRA_V | フロントウィンカー | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> soft_einschalten | nicht_aktiv
+WL_FRA_V | フロントウィンカー | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv -> soft_einschalten | nicht_aktiv -> soft_einschalten
 WL_FRA_H | リアウィンカー | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
 WL_NSW | フロントフォグ | soft_einschalten: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> soft_einschalten | nicht_aktiv -> soft_einschalten | soft_einschalten
 WL_NSL | リアフォグ | soft_einschalten: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
@@ -121,8 +121,8 @@ DRL_TFL_MIT_BFD | デイライトのBrakeForceDisplay | aktiv: 有効<br>nicht_a
 item | description |values | 2014JCW | 2013S | 2015SD
 -- | -- | -- | -- | -- | --
 MIND_ANZ_ZYKL_TIPP_BLK[\|_1\|_2\|_3] | ワンタッチターンシグナル | x1回 | 0x03 -> 0x05 | 0x03 -> 0x05 | 0x03 -> 0x05
-SIDEMARKER_US_MIT_FRA_V | ウィンカーポジション（フロントウィンカー） | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv | nicht_aktiv
-PWM_FRA_V_FKT_SIDEMARKER | ウィンカーポジション（フロントウィンカー）照度 | 1000: 0%<br>06AA: 7.499V<br>0AAA: 12V | 0x1000 -> 0x0AAA | 0x1000 -> 0x0AAA -> 0x06AA | 0x1000
+SIDEMARKER_US_MIT_FRA_V | ウィンカーポジション（フロントウィンカー） | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | nicht_aktiv -> aktiv | nicht_aktiv → aktiv
+PWM_FRA_V_FKT_SIDEMARKER | ウィンカーポジション（フロントウィンカー）照度 | 1000: 0%<br>06AA: 7.499V<br>0AAA: 12V | 0x1000 -> 0x0AAA | 0x1000 -> 0x0AAA -> 0x06AA | 0x1000 → 0x06AA
 ASP_KOMFORT_EINKLAPP | リモコンキーでドアミラー格納 | aktiv: 有効<br>nicht_aktiv: 無効 | nicht_aktiv -> aktiv | aktiv | nicht_aktiv -> aktiv
 FH_TUERAUF_STOP_MAUT_3R | ドアオープン時のワンタッチウィンドウ停止 | aktiv: 有効<br>nicht_aktiv: 無効 | aktiv -> nicht_aktiv | nicht_aktiv | aktiv -> nicht_aktiv
 DOPPELBLINKIMPULS_WARNBLK | ダブルブリンクハザード | aktiv: 有効<br>nicht_aktiv: 無効 |  | nicht_aktiv | nicht_aktiv
